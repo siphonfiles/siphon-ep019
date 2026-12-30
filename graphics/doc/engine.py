@@ -274,6 +274,21 @@ elif THEME == "ep018":
     SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
 
 
+# SIPHON_THEME=ep019 (OneCoin): violet-black, old gold as accent (the "Cryptoqueen" stage gold), red only for
+# the losses; backdrop: a faint coin with a star that turns slowly, and a price line that only ever rises,
+# drawn into a dashed line that leads nowhere.
+elif THEME == "ep019":
+    BG = (0x0E / 255, 0x0A / 255, 0x14 / 255)
+    AMBER = (0xD9 / 255, 0xB4 / 255, 0x5A / 255)
+    INK = (0xEE / 255, 0xEB / 255, 0xF2 / 255)
+    GREY = (0x96 / 255, 0x8F / 255, 0xA6 / 255)
+    DIM = (0x1C / 255, 0x16 / 255, 0x27 / 255)
+    RED = (0xE5 / 255, 0x48 / 255, 0x4A / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Inter")
+    MONO = os.environ.get("SIPHON_MONO", "JetBrains Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -978,6 +993,46 @@ def backdrop_boxes(ctx, t):
     ctx.restore()
 
 
+
+def backdrop_coin(ctx, t):
+    """ep019 backdrop: a faint coin with a five-point star turning slowly (right), and a price line that only
+    rises, then turns into a dashed line that leads nowhere (bottom left)."""
+    ctx.save()
+    cx, cy, r = W - 300, 420, 190
+    sx = abs(math.cos(t * 0.25)) * 0.85 + 0.15
+    ctx.translate(cx, cy)
+    ctx.scale(sx, 1)
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.045)
+    ctx.set_line_width(3 / max(sx, 0.2))
+    ctx.arc(0, 0, r, 0, 2 * math.pi)
+    ctx.stroke()
+    ctx.arc(0, 0, r - 22, 0, 2 * math.pi)
+    ctx.stroke()
+    for k in range(10):
+        ang = -math.pi / 2 + k * math.pi / 5
+        rr = 110 if k % 2 == 0 else 45
+        (ctx.move_to if k == 0 else ctx.line_to)(rr * math.cos(ang), rr * math.sin(ang))
+    ctx.close_path()
+    ctx.stroke()
+    ctx.restore()
+    ctx.save()
+    x0, y0, w, h = 140, H - 170, 760, 260
+    n = 40
+    ph = (t * 0.06) % 1.0
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.06)
+    ctx.set_line_width(2)
+    for i in range(n + 1):
+        u = i / n
+        x = x0 + w * 0.7 * u
+        y = y0 - h * (u ** 1.6) - 6 * math.sin(i * 1.7 + t)
+        (ctx.move_to if i == 0 else ctx.line_to)(x, y)
+    ctx.stroke()
+    ctx.set_dash([10, 12], (t * 12) % 22)
+    ctx.move_to(x0 + w * 0.7, y0 - h)
+    ctx.line_to(x0 + w * (0.7 + 0.3 * (0.4 + 0.6 * ph)), y0 - h - 40)
+    ctx.stroke()
+    ctx.restore()
+
 def backdrop_keypad(ctx, t):
     """ep018 backdrop: a faint 3x4 keypad on the right, a dispenser slot whose light breathes, notes sliding out."""
     ctx.save()
@@ -1097,6 +1152,8 @@ def _render_frame(i):
         backdrop_transfers(ctx, t)
     elif THEME == "ep018":
         backdrop_keypad(ctx, t)
+    elif THEME == "ep019":
+        backdrop_coin(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
