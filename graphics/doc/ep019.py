@@ -151,7 +151,7 @@ def build(tl):
     L("b3", P(G.revenue_card, source="[S14]"), IL("b3_counting_machine", "in"))
     L("b4", IL("b4_profit_folder", "in", kicker="\u2248 $3 BILLION · COUNTED AS PROFIT", source="[S14]"))
     L("b5", IL("b5_monthly_calendar", "in", kicker="GREENWOOD · A CUT OF THE SALES, EVERY MONTH", source="[S3]"),
-        P(E.big_number_v, v=3, value=300, prefix="\u2248 $", suffix=" MILLION", decimals=0,
+        P(E.big_number_v, v=1, value=300, prefix="\u2248 $", suffix=" MILLION", decimals=0,
           caption="GREENWOOD'S TOTAL · ACCORDING TO PROSECUTORS", source="[S3]"))
     L("b5b", IL("b5b_phone_message", "in", kicker="GREENWOOD, ABOUT THE BUYERS: \u201cIDIOTS\u201d", source="[S17]"))
     L("b6", IL("b6_many_screens", "in", statement="Real money in. Numbers on a screen out."))
@@ -214,7 +214,7 @@ def build(tl):
     L("e6", IL("e6_witness_chair", "in", statement="Her brother testified against Scott."), P(G.sentences, upto=5, v=3, source="[S7]"))
     L("e7", IL("e7_letters_pile", "in", statement="Most would probably never get anything back."), ST("According to the prosecutors.", G_, v=22))
     L("e8", IL("e8_claim_form", "in", kicker="APRIL 2026 · A CLAIMS PROCESS OPENS", source="[S9]"),
-        P(E.big_number_v, v=5, value=40, prefix="\u2248 $", suffix=" MILLION", decimals=0,
+        P(E.big_number_v, v=0, value=40, prefix="\u2248 $", suffix=" MILLION", decimals=0,
           caption="FOR PEOPLE WHO BOUGHT 2014-2019 · US", source="[S9]"))
     L("e9", IL("e9_estate_sign", "in", kicker="GERMANY · \u2248 \u20ac10 MILLION FOR VICTIMS", source="[S12]"), ST("Two flats in London, sold.", G_, v=23))
     L("e10", P(G.back_to_victims, source="[S9] [S12]"))
@@ -233,7 +233,7 @@ def build(tl):
     L("h6", IL("h6_unsigned_papers", "in", statement="Unsigned."), ST("No authority has ever confirmed it.", R_, v=28))
     L("h7", IL("h3_reward_envelope", "in", statement="Still listed as wanted."), ST("Alive, as far as the law is concerned.", G_, v=29))
     L("h8", IL("h8_crowd_street", "in", statement="Living under a new name?"), ST("Or gone. Nobody can say.", G_, v=30))
-    L("h9", IL("h9_open_sea", "in", statement="The money is somewhere too."))
+    L("h9", IL("t3_suitcase_door", "in", statement="The missing billions are somewhere too."))
 
     # ---------------- ENDING ----------------
     L("c7a", P(G.status_board, source="[S3] [S4] [S8] [S9] [S12]"))
