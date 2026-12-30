@@ -1,0 +1,159 @@
+Tháng Ba năm nay. Một ngân hàng ở Glendale, Wisconsin.
+Hai người đàn ông dừng xe trước máy ATM của ngân hàng.
+Không ai đưa thẻ vào.
+Không ai bấm mã PIN.
+Một người mở mặt trước của máy bằng một chiếc chìa khóa.
+Màn hình tối đen.
+Rồi nó khởi động lại, như chưa có gì xảy ra.
+Họ lái xe đi.
+Khoảng một giờ sau, họ quay lại.
+Và cỗ máy bắt đầu nhả tiền cho họ.
+Hết cọc này đến cọc khác.
+Một người xòe tiền ra như cái quạt và chụp ảnh tự sướng.
+Hai người đàn ông, một chiếc chìa khóa và khoảng một giờ.
+Khoảng $110,000. Không tài khoản nào bị đụng đến.
+Không thẻ nào bị đánh cắp.
+FBI có một cái tên cho chuyện này.
+Họ gọi đó là một cách mới để cướp ngân hàng.
+Và năm ngoái, chuyện này xảy ra hơn 700 lần.
+Để hiểu cách nó hoạt động,
+bạn phải quên đi vẻ ngoài của một máy ATM.
+Bên trong, thực ra có ba thứ.
+Một chiếc két đầy tiền giấy.
+Một bộ máy đếm tiền.
+Và một chiếc máy tính bình thường.
+Nhiều máy chạy Windows.
+Cùng loại hệ thống có thể đang nằm trên bàn làm việc của bạn.
+Khi bạn đưa thẻ vào,
+chiếc máy tính đó hỏi ngân hàng của bạn một câu duy nhất: người này có được lấy tiền không?
+Nếu ngân hàng đồng ý, máy tính bảo bộ máy đếm bao nhiêu tờ.
+Các kỹ sư gọi lớp lệnh đó là XFS.
+Đó là một chuẩn chung,
+nên máy của các hãng khác nhau đều hiểu cùng một lệnh.
+Chiếc két được làm để chịu được xà beng.
+Điểm yếu là cuộc trò chuyện giữa máy tính và tiền.
+Vì bộ máy không kiểm tra ai đang ra lệnh.
+Nó chỉ đếm.
+Nên nếu người khác ra lệnh, ngân hàng không hề được hỏi.
+Không thẻ. Không tài khoản.
+Không giao dịch nào để ai đó khiếu nại.
+Chỉ là một cỗ máy làm theo lệnh.
+Ý tưởng này không mới. Mùa hè năm 2010,
+một nhà nghiên cứu bảo mật tên Barnaby Jack bước lên sân khấu ở Las Vegas.
+Đó là Black Hat, một trong những hội nghị hacker lớn nhất thế giới.
+Bên cạnh anh là hai máy ATM bình thường.
+Anh từng định trình bày bài nói này một năm trước đó.
+Nó bị hủy vào phút chót, sau khi một hãng sản xuất ATM phản đối.
+Anh không chạm vào két. Không phá ổ khóa nào.
+Một trong hai máy, anh điều khiển từ một nơi hoàn toàn khác, qua mạng.
+Màn hình sáng lên với một chữ duy nhất. Jackpot.
+Một đoạn nhạc nhỏ bắt đầu vang lên.
+Và các máy bắt đầu nhả tiền, ngay trước cả khán phòng.
+Anh không ăn cắp. Anh đang cảnh báo cả ngành.
+Hai hãng có máy anh dùng đã vá xong các lỗ hổng anh trình bày.
+Thông điệp của anh rất đơn giản: những cỗ máy này tin bất cứ thứ gì nói chuyện với chúng.
+Barnaby Jack qua đời năm 2013.
+Đến lúc đó, lời cảnh báo đã rời khỏi hội trường từ lâu.
+Cũng năm đó, 2013,
+các nhà nghiên cứu bảo mật phát hiện một thứ mới trên máy ATM ở Mexico.
+Một phần mềm độc hại.
+Họ đặt tên là Ploutus, theo tên vị thần của cải Hy Lạp.
+Khi đã vào máy, bộ máy đếm tiền nghe lệnh nó thay vì ngân hàng.
+Một phiên bản sau có thể được ra lệnh nhả tiền bằng tin nhắn, gửi từ điện thoại.
+Gần năm năm sau đó,
+không có một vụ nào được xác nhận ở Hoa Kỳ.
+Rồi vào tháng Một năm 2018,
+Secret Service lặng lẽ gửi cảnh báo đến các ngân hàng Mỹ.
+Các vụ tấn công đã vượt qua biên giới.
+Lần đầu tiên, máy ATM ở Hoa Kỳ bị rút sạch theo cách này.
+Theo cảnh báo, các nhóm cải trang thành kỹ thuật viên ATM.
+Không ai nhìn lại lần hai một người đang sửa máy ATM.
+Với người qua đường, màn hình chỉ báo máy đang hỏng.
+Và trong các vụ trước đó, theo cảnh báo,
+tiền ra với tốc độ 40 tờ mỗi 23 giây.
+Tiền được cho vào một chiếc túi lớn.
+Rồi các "kỹ thuật viên" quay lại lấy đồ nghề.
+Trong những vụ đầu tiên ở Mỹ đó,
+theo Secret Service, hơn $1 million đã bị lấy.
+Cách làm này cần một thứ mà màn trình diễn trên sân khấu không cần.
+Phải có người đứng ở máy.
+Đó chính là điều camera ở Glendale ghi lại.
+Không phải một hacker trong phòng tối ở bên kia thế giới.
+Hai người đàn ông trong bãi đỗ xe, với một chiếc chìa khóa.
+Tháng Hai năm nay, FBI gửi cảnh báo đến các ngân hàng trên cả nước.
+Từ năm 2020, 1,900 vụ tấn công jackpotting đã được báo cáo ở Hoa Kỳ.
+Hơn 700 vụ chỉ riêng trong năm 2025.
+Riêng năm đó đã khiến các ngân hàng thiệt hại hơn $20 million.
+Trong các vụ án được đưa ra từ năm 2021,
+Bộ Tư pháp ước tính thiệt hại khoảng $40 million.
+Theo lời FBI, tiền có thể ra chỉ trong vài phút.
+Và thường thì không ai nhận ra cho đến khi tiền đã mất.
+Một tuần sau Glendale, ở Greenfield, một thị trấn khác gần Milwaukee,
+khoảng $230,000 đã ra khỏi máy của một ngân hàng khác.
+Chưa ai nói hai vụ có liên quan hay không.
+Ở Texas, chỉ trong một quận, hơn $236,000 đã mất theo cách tương tự.
+Đêm Giao thừa 2025, theo công tố viên,
+một máy ở Norwich, Connecticut cũng bị tấn công.
+Và đây là phần mọi người hay hiểu sai.
+Nếu bạn từng dùng một trong những máy đó, tiền của bạn chưa bao giờ gặp nguy hiểm.
+Jackpotting không lấy tiền từ tài khoản.
+Nó lấy tiền từ máy.
+Người chịu thiệt là ngân hàng, hoặc cửa hàng nhỏ sở hữu chiếc máy.
+Và đó cũng là lý do hầu hết mọi người chưa từng nghe đến nó.
+Vậy ai đứng sau chuyện này?
+Tại một tòa án ở Nebraska,
+các công tố viên liên bang đang xây dựng vụ án lớn nhất thuộc loại này.
+Đến tháng Hai, 93 người đã bị truy tố.
+Bắt đầu với 54 người vào tháng Mười Hai năm 2025.
+Rồi thêm 31 người vào tháng Một. Rồi thêm sáu người.
+Bộ Tư pháp liên hệ vụ án với một băng đảng Venezuela mà chính phủ Mỹ đã xếp vào danh sách tổ chức khủng bố.
+Theo cáo trạng,
+các nhóm di chuyển theo đoàn, bằng nhiều xe.
+Trước hết họ quan sát một ngân hàng hoặc một hợp tác xã tín dụng.
+Máy đặt ở đâu.
+Nó có loại báo động nào.
+Rồi, theo công tố viên, họ mở máy và cài phần mềm độc hại vào.
+Thiệt hại của các ngân hàng trong vụ đó, tính đến nay: hơn $6 million.
+Và ít nhất $1.7 million nữa mà họ cố lấy nhưng không được.
+Mỗi lần thử, theo Bộ Tư pháp,
+khiến ngân hàng thiệt hại hơn $100,000.
+Các tội danh gồm gian lận ngân hàng, đột nhập trộm cắp ngân hàng và phá hoại máy tính.
+Mức án tối đa từ 20 năm đến 335 năm.
+Không chỉ có Nebraska.
+Đầu năm nay, hai người đàn ông bị bắt ở Augusta,
+Maine, sau điều mà công tố viên gọi là một vụ jackpotting bất thành.
+Chưa có điều gì trong số này được chứng minh trước tòa.
+Đây là các cáo buộc.
+Mỗi người trong số họ đều được suy đoán vô tội.
+Vậy tại sao một mánh từ một hội nghị năm 2010 vẫn còn hiệu quả?
+Vì điểm yếu không phải lỗi của một chiếc máy.
+Nó nằm ở cách những cỗ máy này được làm ra.
+Ngay từ năm 2018, lời khuyên của Secret Service đã rất thẳng thắn.
+Những máy vẫn chạy Windows XP là mục tiêu dễ nhất.
+Hãy cập nhật chúng.
+Lời khuyên của FBI cho các ngân hàng đọc gần như một danh sách những gì đang bị bỏ ngỏ.
+Ổ khóa không thể cứ thế mua trên mạng.
+Báo động khi cửa bảo trì mở mà không có ai theo lịch.
+Cảm biến rung và nhiệt.
+Camera giữ lại các đoạn ghi hình.
+Mã hóa chiếc máy tính bên trong.
+Kiểm tra, mỗi lần khởi động, rằng đó vẫn là máy tính ngân hàng đã lắp.
+Và nếu có gì bất thường, tắt máy trước khi nó nhả tiền.
+Huấn luyện những người bảo trì máy để nhận ra khi có gì không ổn.
+Và kể cho các ngân hàng khác những gì bạn đã thấy.
+Không điều nào trong số đó là công nghệ mới.
+Đó vẫn là ý tưởng Barnaby Jack đã trình bày trên sân khấu.
+Đừng tin bất cứ thứ gì đang nói chuyện với bạn.
+Nếu có lúc bạn thấy ai đó mở mặt trước của một máy ATM,
+mà không có xe ngân hàng nào gần đó, thì nên gọi báo.
+Vậy, tính đến cuối tháng Mười Hai.
+1,900 vụ tấn công ở Hoa Kỳ từ năm 2020.
+Hơn $20 million chỉ trong một năm.
+93 người bị truy tố chỉ trong một vụ án.
+Không tài khoản khách hàng nào bị rút sạch. Chỉ có những cỗ máy.
+Còn ở Glendale, những người đàn ông trong video?
+Trong các bản tin chúng tôi tìm được, chưa ai bị truy tố vì vụ đó.
+Ở đâu đó, có một tấm ảnh tự sướng với chiếc quạt bằng tiền giấy.
+Chụp ngay trước một camera đã ghi lại từng giây.
+Đây là Siphon Files.
+Mọi thông tin trong video này đều có nguồn trong phần mô tả.

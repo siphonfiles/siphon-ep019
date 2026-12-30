@@ -1,0 +1,159 @@
+Marzo de este año. Un banco en Glendale, Wisconsin.
+Dos hombres se detienen junto a su cajero automático.
+Ninguno de los dos mete una tarjeta.
+Ninguno de los dos teclea un PIN.
+Uno de ellos abre el frente de la máquina con una llave.
+La pantalla se pone negra.
+Luego vuelve a arrancar, como si no hubiera pasado nada.
+Se marchan.
+Más o menos una hora después, vuelven.
+Y la máquina empieza a darles dinero.
+Fajo tras fajo.
+Uno de ellos abre los billetes en abanico y se hace un selfie.
+Dos hombres, una llave y más o menos una hora.
+Unos $110,000. Ninguna cuenta fue tocada.
+Ninguna tarjeta fue robada.
+El FBI tiene un nombre para esto.
+Lo llama una nueva forma de robar un banco.
+Y el año pasado ocurrió más de 700 veces.
+Para entender cómo funciona,
+hay que olvidar cómo se ve un cajero automático desde fuera.
+Por dentro, en realidad son tres cosas.
+Una caja fuerte llena de billetes.
+Un mecanismo que los cuenta.
+Y un ordenador corriente.
+Muchos de ellos funcionan con Windows.
+El mismo tipo de sistema que podría estar en tu escritorio.
+Cuando metes tu tarjeta,
+ese ordenador le hace a tu banco una sola pregunta: ¿esta persona puede llevarse el dinero?
+Si el banco dice que sí, el ordenador le dice al mecanismo cuántos billetes contar.
+Los ingenieros llaman a esa capa de órdenes XFS.
+Es un estándar compartido,
+así que máquinas de distintos fabricantes entienden las mismas órdenes.
+La caja fuerte está hecha para resistir una palanca.
+El punto débil es la conversación entre el ordenador y el dinero.
+Porque el mecanismo no comprueba quién lo pide.
+Solo cuenta.
+Así que si otro da las órdenes, al banco nunca se le pregunta.
+Sin tarjeta. Sin cuenta.
+Sin ninguna transacción que alguien pueda reclamar.
+Solo una máquina haciendo lo que le dijeron.
+La idea no es nueva. En el verano de 2010,
+un investigador de seguridad llamado Barnaby Jack subió a un escenario en Las Vegas.
+Era Black Hat, una de las mayores conferencias de hacking del mundo.
+A su lado, dos cajeros automáticos corrientes.
+Había intentado dar la misma charla un año antes.
+La cancelaron en el último momento, después de que un fabricante de cajeros protestara.
+No tocó la caja fuerte. No forzó ninguna cerradura.
+A una de las máquinas llegó desde otro lugar por completo, a través de una red.
+La pantalla se iluminó con una sola palabra. Jackpot.
+Empezó a sonar una melodía.
+Y las máquinas empezaron a escupir dinero, delante de toda la sala.
+No estaba robando. Estaba advirtiendo a la industria.
+Los dos fabricantes cuyas máquinas usó ya habían corregido los fallos que mostró.
+Su mensaje era sencillo: estas máquinas confían en cualquiera que les hable.
+Barnaby Jack murió en 2013.
+Para entonces, la advertencia ya había salido de la sala de conferencias.
+Ese mismo año, 2013,
+investigadores de seguridad encontraron algo nuevo en cajeros de Mexico.
+Un programa malicioso.
+Lo llamaron Ploutus, por el dios griego de la riqueza.
+Una vez en una máquina, el mecanismo del dinero le obedecía a él y no al banco.
+Una versión posterior podía recibir la orden de pagar por un mensaje de texto, enviado desde un teléfono.
+Durante casi cinco años después,
+no hubo ni un solo caso confirmado en Estados Unidos.
+Entonces, en enero de 2018,
+el Secret Service envió un discreto aviso a los bancos estadounidenses.
+Los ataques habían cruzado la frontera.
+Por primera vez, cajeros de Estados Unidos habían sido vaciados de esta manera.
+Según el aviso, los grupos se vestían de técnicos de cajeros.
+Nadie mira dos veces a un hombre que arregla un cajero.
+Para cualquiera que pasara, la pantalla solo decía que la máquina estaba fuera de servicio.
+Y en ataques anteriores, decía la alerta,
+los billetes salían a razón de 40 cada 23 segundos.
+El dinero iba a una bolsa grande.
+Luego los técnicos volvían a recoger su equipo.
+En esos primeros casos estadounidenses,
+según el Secret Service, se llevaron más de $1 million.
+El método necesitaba algo que la demostración en el escenario no.
+Alguien tenía que estar frente a la máquina.
+Que es justo lo que muestra la cámara de Glendale.
+No un hacker en un cuarto oscuro al otro lado del mundo.
+Dos hombres en un aparcamiento, con una llave.
+En febrero de este año, el FBI envió una alerta a bancos de todo el país.
+Desde 2020, se habían denunciado 1,900 ataques de jackpotting en Estados Unidos.
+Más de 700 ocurrieron solo en 2025.
+Ese único año les costó a los bancos más de $20 million.
+En los casos que ha llevado desde 2021,
+el Departamento de Justicia cifra las pérdidas en unos $40 million.
+En palabras del FBI, el dinero puede salir en minutos.
+Y a menudo nadie se da cuenta hasta que ya no está.
+Una semana después de Glendale, en Greenfield, otro pueblo cerca de Milwaukee,
+salieron unos $230,000 de la máquina de otro banco.
+Nadie ha dicho si los dos casos están relacionados.
+En Texas, en un solo condado, más de $236,000 desaparecieron igual.
+En la Nochevieja de 2025, según la fiscalía,
+también atacaron una máquina en Norwich, Connecticut.
+Y esta es la parte que la gente entiende mal.
+Si usaste una de esas máquinas, tu dinero nunca estuvo en peligro.
+El jackpotting no saca dinero de las cuentas.
+Lo saca de la máquina.
+Paga el banco, o el pequeño negocio dueño de la máquina.
+Y por eso mismo la mayoría de la gente nunca ha oído hablar de él.
+Entonces, ¿quién está detrás?
+En un tribunal de Nebraska,
+los fiscales federales han ido armando el mayor caso de este tipo.
+Para febrero, 93 personas habían sido acusadas.
+Empezó con 54 en diciembre de 2025.
+Luego 31 más en enero. Luego seis más.
+El Departamento de Justicia vincula el caso a una banda venezolana que el gobierno de Estados Unidos ha designado organización terrorista.
+Según las acusaciones,
+los grupos viajaban juntos, en varios vehículos.
+Primero miraban un banco o una cooperativa de crédito.
+Dónde estaba la máquina.
+Qué tipo de alarma tenía.
+Luego, alega la fiscalía, abrían la máquina y le instalaban el programa malicioso.
+Las pérdidas de los bancos en ese caso, hasta ahora: más de $6 million.
+Y al menos $1.7 million más que intentaron llevarse y no consiguieron.
+Cada intento, según el Departamento de Justicia,
+le costó al banco más de $100,000.
+Los cargos incluyen fraude bancario, robo con fuerza en banco y daños a ordenadores.
+Las penas máximas van de 20 años a 335.
+No es solo Nebraska.
+A principios de este año, dos hombres fueron detenidos en Augusta,
+Maine, tras lo que la fiscalía llama un intento de jackpotting.
+Nada de esto se ha probado todavía en un tribunal.
+Son acusaciones.
+Cada uno de ellos se presume inocente.
+Entonces, ¿por qué sigue funcionando un truco de una conferencia de 2010?
+Porque el punto débil no es un fallo de una sola máquina.
+Está en cómo se construyen estas máquinas.
+Ya en 2018, el consejo del Secret Service fue tajante.
+Las máquinas que aún usaban Windows XP eran los blancos más fáciles.
+Actualícenlas.
+El consejo del FBI a los bancos parece casi una lista de lo que se ha dejado abierto.
+Cerraduras que no se puedan comprar sin más por internet.
+Una alarma cuando la puerta de servicio se abre y no había nadie previsto.
+Sensores de vibración y de calor.
+Cámaras que conserven sus grabaciones.
+Cifrar el ordenador de dentro.
+Comprobar, cada vez que arranca, que sigue siendo el ordenador que instaló el banco.
+Y si algo parece raro, apagar la máquina antes de que pague.
+Formar a quienes hacen el mantenimiento para que noten cuando algo no cuadra.
+Y contar a los demás bancos lo que se ha visto.
+Nada de eso es tecnología nueva.
+Es la misma idea que Barnaby Jack mostró en el escenario.
+No te fíes de cualquiera que te hable.
+Si alguna vez ves a alguien con el frente de un cajero abierto,
+y ninguna furgoneta del banco a la vista, vale la pena llamar.
+Así que, a finales de diciembre.
+1,900 ataques en Estados Unidos desde 2020.
+Más de $20 million en un solo año.
+93 personas acusadas solo en un caso.
+Ninguna cuenta de cliente vaciada. Solo las máquinas.
+¿Y en Glendale, los hombres del vídeo?
+En los reportes que encontramos, nadie ha sido acusado todavía por ello.
+En algún lugar hay un selfie con un abanico de billetes.
+Hecho delante de una cámara que grabó cada segundo.
+Esto es Siphon Files.
+Cada afirmación de este vídeo tiene su fuente en la descripción.

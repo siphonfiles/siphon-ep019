@@ -1,0 +1,159 @@
+Martie, anul acesta. O bancă din Glendale, Wisconsin.
+Doi bărbați opresc lângă bancomatul ei.
+Niciunul nu introduce vreun card.
+Niciunul nu tastează vreun PIN.
+Unul dintre ei deschide partea din față a aparatului cu o cheie.
+Ecranul se face negru.
+Apoi pornește din nou, de parcă nimic nu s-ar fi întâmplat.
+Pleacă.
+Cam o oră mai târziu, se întorc.
+Iar aparatul începe să le dea bani.
+Teanc după teanc.
+Unul dintre ei face bancnotele evantai și își face un selfie.
+Doi bărbați, o cheie și cam o oră.
+Aproximativ $110,000. Niciun cont nu a fost atins.
+Niciun card nu a fost furat.
+FBI-ul are un nume pentru asta.
+Îi spune un nou mod de a jefui o bancă.
+Iar anul trecut, s-a întâmplat de peste 700 de ori.
+Ca să înțelegi cum funcționează,
+trebuie să uiți cum arată un bancomat pe dinafară.
+Înăuntru sunt de fapt trei lucruri.
+Un seif plin de bancnote.
+Un mecanism care le numără.
+Și un calculator obișnuit.
+Multe dintre ele rulează Windows.
+Același tip de sistem care ar putea fi pe biroul tău.
+Când îți introduci cardul,
+calculatorul îi pune băncii tale o singură întrebare: are omul acesta voie să primească banii?
+Dacă banca spune da, calculatorul îi spune mecanismului câte bancnote să numere.
+Inginerii numesc acest strat de comenzi XFS.
+E un standard comun,
+așa că aparatele de la producători diferiți înțeleg aceleași comenzi.
+Seiful e construit să reziste unei rangi.
+Punctul slab e conversația dintre calculator și bani.
+Pentru că mecanismul nu verifică cine cere.
+Doar numără.
+Așa că, dacă altcineva dă ordinele, banca nu mai e întrebată deloc.
+Fără card. Fără cont.
+Fără vreo tranzacție pe care cineva s-o conteste.
+Doar un aparat care face ce i s-a spus.
+Ideea nu e nouă. În vara lui 2010,
+un cercetător în securitate pe nume Barnaby Jack a urcat pe o scenă în Las Vegas.
+Era Black Hat, una dintre cele mai mari conferințe de hacking din lume.
+Lângă el, două bancomate obișnuite.
+Încercase să țină aceeași prezentare cu un an înainte.
+A fost anulată în ultimul moment, după ce un producător de bancomate a obiectat.
+N-a atins seiful. N-a forțat nicio încuietoare.
+Pe unul dintre aparate l-a accesat de cu totul altundeva, printr-o rețea.
+Pe ecran a apărut un singur cuvânt. Jackpot.
+A început să cânte o melodie.
+Iar aparatele au început să scuipe bani, în fața întregii săli.
+Nu fura. Avertiza industria.
+Cei doi producători ale căror aparate le folosise reparaseră deja defectele pe care le arăta.
+Mesajul lui era simplu: aceste aparate au încredere în orice vorbește cu ele.
+Barnaby Jack a murit în 2013.
+Până atunci, avertismentul ieșise deja din sala de conferințe.
+Chiar în același an, 2013,
+cercetători în securitate au găsit ceva nou pe bancomate din Mexico.
+Un program malițios.
+L-au numit Ploutus, după zeul grec al bogăției.
+Odată ajuns pe un aparat, mecanismul de bani îi răspundea lui în loc de bancă.
+O versiune ulterioară putea fi pusă să plătească printr-un SMS, trimis de pe un telefon.
+Aproape cinci ani după aceea,
+n-a existat niciun caz confirmat în Statele Unite.
+Apoi, în ianuarie 2018,
+Secret Service a trimis un avertisment discret băncilor americane.
+Atacurile trecuseră granița.
+Pentru prima dată, bancomate din Statele Unite fuseseră golite în felul acesta.
+Potrivit avertismentului, echipele se îmbrăcau ca tehnicieni de bancomate.
+Nimeni nu se uită de două ori la un om care repară un bancomat.
+Pentru oricine trecea pe acolo, ecranul arăta doar că aparatul e defect.
+Iar în atacurile anterioare, spunea alerta,
+bancnotele ieșeau câte 40 la fiecare 23 de secunde.
+Banii intrau într-o geantă mare.
+Apoi tehnicienii se întorceau să-și ia echipamentul.
+În acele prime cazuri americane,
+spunea Secret Service, au fost luați peste $1 million.
+Metoda avea nevoie de un lucru de care demonstrația de pe scenă nu avea nevoie.
+Cineva trebuia să stea la aparat.
+Exact ce arată camera din Glendale.
+Nu un hacker într-o cameră întunecată, de cealaltă parte a lumii.
+Doi bărbați într-o parcare, cu o cheie.
+În februarie anul acesta, FBI a trimis o alertă băncilor din toată țara.
+Din 2020, fuseseră raportate în Statele Unite 1,900 de atacuri de tip jackpotting.
+Peste 700 dintre ele au avut loc doar în 2025.
+Doar anul acela le-a costat pe bănci peste $20 million.
+În cazurile aduse în instanță din 2021,
+Departamentul de Justiție estimează pierderile la aproximativ $40 million.
+În cuvintele FBI, banii pot ieși în câteva minute.
+Și adesea, nimeni nu observă până nu dispar.
+La o săptămână după Glendale, în Greenfield, un alt oraș de lângă Milwaukee,
+aproximativ $230,000 au ieșit din aparatul altei bănci.
+Nimeni n-a spus dacă cele două au legătură.
+În Texas, într-un singur comitat, peste $236,000 s-au dus la fel.
+În noaptea de Revelion 2025, spun procurorii,
+a fost lovit și un aparat din Norwich, Connecticut.
+Și iată partea pe care oamenii o înțeleg greșit.
+Dacă ai folosit unul dintre aceste aparate, banii tăi n-au fost niciodată în pericol.
+Jackpotting-ul nu ia bani din conturi.
+Îi ia din aparat.
+Plătește banca, sau mica afacere care deține aparatul.
+Și tocmai de aceea cei mai mulți oameni n-au auzit niciodată de el.
+Deci cine face asta?
+Într-un tribunal din Nebraska,
+procurorii federali construiesc cel mai mare caz de acest fel.
+Până în februarie, fuseseră puse sub acuzare 93 de persoane.
+A început cu 54 în decembrie 2025.
+Apoi încă 31 în ianuarie. Apoi încă șase.
+Departamentul de Justiție leagă cazul de o bandă venezueleană pe care guvernul SUA a declarat-o organizație teroristă.
+Potrivit rechizitoriilor,
+echipele se deplasau în grupuri, cu mai multe mașini.
+Mai întâi se uitau la o bancă sau la o cooperativă de credit.
+Unde era aparatul.
+Ce fel de alarmă avea.
+Apoi, susțin procurorii, deschideau aparatul și instalau programul malițios pe el.
+Pierderile băncilor în acel caz, până acum: peste $6 million.
+Și cel puțin $1.7 million în plus pe care au încercat să-i ia și nu i-au obținut.
+Fiecare încercare, potrivit Departamentului de Justiție,
+a costat banca peste $100,000.
+Acuzațiile includ fraudă bancară, furt din bancă prin efracție și distrugerea calculatoarelor.
+Pedepsele maxime merg de la 20 de ani până la 335.
+Nu e doar Nebraska.
+La începutul acestui an, doi bărbați au fost arestați în Augusta,
+Maine, după ceea ce procurorii numesc o tentativă de jackpotting.
+Nimic din toate acestea nu a fost dovedit încă în instanță.
+Sunt acuzații.
+Fiecare dintre ei e prezumat nevinovat.
+Atunci de ce mai funcționează un truc de la o conferință din 2010?
+Pentru că slăbiciunea nu e un defect al unui singur aparat.
+E în felul în care sunt construite aceste aparate.
+Încă din 2018, sfatul Secret Service era direct.
+Aparatele care încă rulau Windows XP erau cele mai ușoare ținte.
+Actualizați-le.
+Sfatul FBI pentru bănci se citește aproape ca o listă a ce a rămas descuiat.
+Încuietori pe care nu le poți cumpăra pur și simplu online.
+O alarmă când ușa de service se deschide și nu era nimeni programat.
+Senzori pentru vibrații și căldură.
+Camere care își păstrează înregistrările.
+Criptați calculatorul dinăuntru.
+Verificați, la fiecare pornire, că e tot calculatorul instalat de bancă.
+Iar dacă ceva pare în neregulă, opriți aparatul înainte să plătească.
+Instruiți oamenii care întrețin aparatele să observe când ceva nu e în regulă.
+Și spuneți-le celorlalte bănci ce ați văzut.
+Nimic din toate acestea nu e tehnologie nouă.
+E aceeași idee pe care a arătat-o Barnaby Jack pe scenă.
+Nu ai încredere în orice vorbește cu tine.
+Dacă vezi vreodată pe cineva cu partea din față a unui bancomat deschisă,
+și nicio dubă a băncii prin preajmă, merită să suni.
+Deci, la sfârșitul lui decembrie.
+1,900 de atacuri în Statele Unite din 2020.
+Peste $20 million într-un singur an.
+93 de persoane acuzate doar într-un singur caz.
+Niciun cont de client golit. Doar aparatele.
+Iar în Glendale, bărbații din înregistrare?
+În relatările pe care le-am găsit, nimeni n-a fost încă acuzat pentru asta.
+Undeva, există un selfie cu un evantai de bancnote.
+Făcut în fața unei camere care a înregistrat fiecare secundă.
+Acesta este Siphon Files.
+Fiecare afirmație din acest video are sursa în descriere.

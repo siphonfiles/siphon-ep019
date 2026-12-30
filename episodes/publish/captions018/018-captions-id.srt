@@ -1,0 +1,635 @@
+1
+00:00:00,600 --> 00:00:03,615
+Maret tahun ini. Sebuah bank di Glendale, Wisconsin.
+
+2
+00:00:03,615 --> 00:00:05,876
+Dua pria berhenti di depan mesin ATM-nya.
+
+3
+00:00:06,236 --> 00:00:08,001
+Tak satu pun memasukkan kartu.
+
+4
+00:00:08,001 --> 00:00:09,595
+Tak satu pun mengetik PIN.
+
+5
+00:00:09,955 --> 00:00:12,790
+Salah satunya membuka bagian depan mesin dengan kunci.
+
+6
+00:00:12,790 --> 00:00:13,945
+Layarnya menjadi hitam.
+
+7
+00:00:13,945 --> 00:00:16,308
+Lalu menyala lagi, seolah tak terjadi apa-apa.
+
+8
+00:00:16,668 --> 00:00:17,600
+Mereka pergi.
+
+9
+00:00:17,600 --> 00:00:19,696
+Sekitar satu jam kemudian, mereka kembali.
+
+10
+00:00:20,056 --> 00:00:22,461
+Dan mesin itu mulai memberi mereka uang.
+
+11
+00:00:22,461 --> 00:00:23,491
+Gepok demi gepok.
+
+12
+00:00:23,491 --> 00:00:26,354
+Salah satunya membentangkan uang seperti kipas dan berswafoto.
+
+13
+00:00:26,714 --> 00:00:29,176
+Dua pria, satu kunci, dan sekitar satu jam.
+
+14
+00:00:29,536 --> 00:00:33,226
+Sekitar $110,000. Tak ada rekening yang disentuh.
+
+15
+00:00:33,226 --> 00:00:35,188
+Tak ada kartu yang dicuri.
+
+16
+00:00:35,548 --> 00:00:37,193
+FBI punya nama untuk ini.
+
+17
+00:00:37,193 --> 00:00:39,307
+Menyebutnya cara baru merampok bank.
+
+18
+00:00:39,307 --> 00:00:42,068
+Dan tahun lalu, ini terjadi lebih dari 700 kali.
+
+19
+00:00:47,318 --> 00:00:48,788
+Untuk memahami cara kerjanya,
+
+20
+00:00:48,788 --> 00:00:52,185
+Anda harus melupakan rupa mesin ATM dari luar.
+
+21
+00:00:52,545 --> 00:00:54,500
+Di dalamnya, sebenarnya ada tiga hal.
+
+22
+00:00:54,500 --> 00:00:55,744
+Brankas berisi uang kertas.
+
+23
+00:00:55,744 --> 00:00:57,699
+Mekanisme yang menghitungnya.
+
+24
+00:00:57,699 --> 00:00:59,180
+Dan sebuah komputer biasa.
+
+25
+00:00:59,540 --> 00:01:00,847
+Banyak di antaranya memakai Windows.
+
+26
+00:01:00,847 --> 00:01:03,513
+Jenis sistem yang sama yang mungkin ada di meja Anda.
+
+27
+00:01:03,873 --> 00:01:05,197
+Saat Anda memasukkan kartu,
+
+28
+00:01:05,197 --> 00:01:09,473
+komputer itu mengajukan satu pertanyaan ke bank Anda: bolehkah orang ini mengambil uangnya?
+
+29
+00:01:09,833 --> 00:01:13,972
+Jika bank bilang ya, komputer memberi tahu mekanisme berapa lembar yang harus dihitung.
+
+30
+00:01:14,332 --> 00:01:16,745
+Para insinyur menyebut lapisan perintah itu XFS.
+
+31
+00:01:16,745 --> 00:01:18,132
+Itu standar bersama,
+
+32
+00:01:18,132 --> 00:01:21,932
+jadi mesin dari produsen berbeda memahami perintah yang sama.
+
+33
+00:01:22,292 --> 00:01:24,094
+Brankas dibuat untuk menahan linggis.
+
+34
+00:01:24,094 --> 00:01:27,549
+Titik lemahnya adalah percakapan antara komputer dan uang.
+
+35
+00:01:27,909 --> 00:01:30,547
+Karena mekanismenya tidak memeriksa siapa yang meminta.
+
+36
+00:01:30,547 --> 00:01:31,355
+Ia hanya menghitung.
+
+37
+00:01:31,715 --> 00:01:35,850
+Jadi jika orang lain yang memberi perintah, bank tak pernah ditanya sama sekali.
+
+38
+00:01:36,210 --> 00:01:37,408
+Tanpa kartu. Tanpa rekening.
+
+39
+00:01:37,408 --> 00:01:39,625
+Tanpa transaksi yang bisa disanggah siapa pun.
+
+40
+00:01:39,625 --> 00:01:41,901
+Hanya mesin yang melakukan apa yang diperintahkan.
+
+41
+00:01:44,401 --> 00:01:46,926
+Idenya bukan hal baru. Pada musim panas 2010,
+
+42
+00:01:46,926 --> 00:01:51,376
+seorang peneliti keamanan bernama Barnaby Jack naik ke panggung di Las Vegas.
+
+43
+00:01:51,736 --> 00:01:55,781
+Itu Black Hat, salah satu konferensi peretasan terbesar di dunia.
+
+44
+00:01:55,781 --> 00:01:58,034
+Di sampingnya, dua mesin ATM biasa.
+
+45
+00:01:58,394 --> 00:02:01,231
+Ia pernah mencoba membawakan presentasi yang sama setahun sebelumnya.
+
+46
+00:02:01,231 --> 00:02:04,748
+Presentasi itu dibatalkan di menit terakhir, setelah sebuah produsen ATM keberatan.
+
+47
+00:02:05,108 --> 00:02:07,736
+Ia tidak menyentuh brankas. Ia tidak membongkar kunci apa pun.
+
+48
+00:02:08,096 --> 00:02:11,890
+Salah satu mesin ia jangkau dari tempat yang sama sekali lain, lewat jaringan.
+
+49
+00:02:12,250 --> 00:02:15,090
+Layarnya menyala dengan satu kata. Jackpot.
+
+50
+00:02:15,090 --> 00:02:16,942
+Sebuah lagu kecil mulai diputar.
+
+51
+00:02:17,302 --> 00:02:20,822
+Dan mesin-mesin itu mulai memuntahkan uang, di depan seluruh ruangan.
+
+52
+00:02:21,182 --> 00:02:23,768
+Ia tidak mencuri. Ia sedang memperingatkan industri.
+
+53
+00:02:24,128 --> 00:02:27,772
+Dua produsen yang mesinnya ia pakai sudah memperbaiki celah yang ia tunjukkan.
+
+54
+00:02:28,132 --> 00:02:31,980
+Pesannya sederhana: mesin-mesin ini memercayai apa pun yang berbicara dengannya.
+
+55
+00:02:32,340 --> 00:02:33,937
+Barnaby Jack meninggal pada 2013.
+
+56
+00:02:33,937 --> 00:02:37,499
+Saat itu, peringatannya sudah lama keluar dari ruang konferensi.
+
+57
+00:02:39,999 --> 00:02:41,379
+Pada tahun yang sama, 2013,
+
+58
+00:02:41,379 --> 00:02:45,849
+peneliti keamanan menemukan sesuatu yang baru di mesin ATM di Mexico.
+
+59
+00:02:46,209 --> 00:02:47,212
+Sebuah perangkat lunak jahat.
+
+60
+00:02:47,212 --> 00:02:50,064
+Mereka menamainya Ploutus, dari dewa kekayaan Yunani.
+
+61
+00:02:50,424 --> 00:02:54,501
+Begitu masuk ke mesin, mekanisme uang menuruti perangkat itu, bukan bank.
+
+62
+00:02:54,861 --> 00:02:58,998
+Versi berikutnya bisa disuruh mengeluarkan uang lewat SMS, dikirim dari ponsel.
+
+63
+00:02:59,358 --> 00:03:01,149
+Selama hampir lima tahun setelahnya,
+
+64
+00:03:01,149 --> 00:03:04,296
+tak ada satu pun kasus yang terkonfirmasi di Amerika Serikat.
+
+65
+00:03:04,656 --> 00:03:06,058
+Lalu, pada Januari 2018,
+
+66
+00:03:06,058 --> 00:03:09,944
+Secret Service mengirim peringatan diam-diam ke bank-bank Amerika.
+
+67
+00:03:10,304 --> 00:03:11,938
+Serangan itu sudah melintasi perbatasan.
+
+68
+00:03:11,938 --> 00:03:15,720
+Untuk pertama kalinya, mesin ATM di Amerika Serikat dikuras dengan cara ini.
+
+69
+00:03:16,080 --> 00:03:19,494
+Menurut peringatan itu, para kru menyamar sebagai teknisi ATM.
+
+70
+00:03:19,494 --> 00:03:22,204
+Tak ada yang melirik dua kali pada pria yang memperbaiki ATM.
+
+71
+00:03:22,564 --> 00:03:26,665
+Bagi siapa pun yang lewat, layar hanya menunjukkan mesin sedang rusak.
+
+72
+00:03:27,025 --> 00:03:29,736
+Dan dalam serangan sebelumnya, kata peringatan itu,
+
+73
+00:03:29,736 --> 00:03:32,656
+uang keluar dengan laju 40 lembar setiap 23 detik.
+
+74
+00:03:33,016 --> 00:03:34,509
+Uangnya masuk ke sebuah tas besar.
+
+75
+00:03:34,509 --> 00:03:37,301
+Lalu para teknisi kembali untuk mengambil peralatan mereka.
+
+76
+00:03:37,661 --> 00:03:39,417
+Dalam kasus-kasus pertama di Amerika itu,
+
+77
+00:03:39,417 --> 00:03:42,696
+menurut Secret Service, lebih dari $1 million dibawa kabur.
+
+78
+00:03:43,056 --> 00:03:45,659
+Metode ini butuh satu hal yang tidak dibutuhkan pertunjukan di panggung.
+
+79
+00:03:45,659 --> 00:03:47,586
+Seseorang harus berdiri di depan mesin.
+
+80
+00:03:47,946 --> 00:03:50,583
+Persis itulah yang ditunjukkan kamera di Glendale.
+
+81
+00:03:50,943 --> 00:03:54,257
+Bukan peretas di kamar gelap di belahan dunia lain.
+
+82
+00:03:54,257 --> 00:03:56,166
+Dua pria di tempat parkir, dengan sebuah kunci.
+
+83
+00:03:58,666 --> 00:04:03,101
+Pada Februari tahun ini, FBI mengirim peringatan ke bank-bank di seluruh negeri.
+
+84
+00:04:03,461 --> 00:04:08,765
+Sejak 2020, 1,900 serangan jackpotting dilaporkan di Amerika Serikat.
+
+85
+00:04:09,125 --> 00:04:12,475
+Lebih dari 700 di antaranya terjadi pada 2025 saja.
+
+86
+00:04:12,835 --> 00:04:15,768
+Satu tahun itu merugikan bank lebih dari $20 million.
+
+87
+00:04:16,128 --> 00:04:18,830
+Dari perkara yang diajukannya sejak 2021,
+
+88
+00:04:18,830 --> 00:04:22,726
+Departemen Kehakiman memperkirakan kerugiannya sekitar $40 million.
+
+89
+00:04:23,086 --> 00:04:26,490
+Menurut FBI, uang bisa keluar dalam hitungan menit.
+
+90
+00:04:26,490 --> 00:04:29,188
+Dan sering kali, tak ada yang sadar sampai uangnya hilang.
+
+91
+00:04:29,548 --> 00:04:33,906
+Seminggu setelah Glendale, di Greenfield, kota lain dekat Milwaukee,
+
+92
+00:04:33,906 --> 00:04:37,208
+sekitar $230,000 keluar dari mesin bank lain.
+
+93
+00:04:37,568 --> 00:04:39,897
+Tak ada yang menyatakan apakah keduanya berkaitan.
+
+94
+00:04:40,257 --> 00:04:45,153
+Di Texas, di satu county saja, lebih dari $236,000 hilang dengan cara yang sama.
+
+95
+00:04:45,513 --> 00:04:48,248
+Pada malam Tahun Baru 2025, menurut jaksa,
+
+96
+00:04:48,248 --> 00:04:51,393
+sebuah mesin di Norwich, Connecticut, juga dibobol.
+
+97
+00:04:51,753 --> 00:04:53,643
+Dan inilah bagian yang sering disalahpahami.
+
+98
+00:04:53,643 --> 00:04:57,013
+Jika Anda memakai salah satu mesin itu, uang Anda tidak pernah dalam bahaya.
+
+99
+00:04:57,373 --> 00:04:59,671
+Jackpotting tidak mengambil uang dari rekening.
+
+100
+00:04:59,671 --> 00:05:01,153
+Ia mengambilnya dari mesin.
+
+101
+00:05:01,153 --> 00:05:04,217
+Yang menanggung adalah bank, atau usaha kecil pemilik mesin.
+
+102
+00:05:04,577 --> 00:05:06,935
+Dan itu juga sebabnya kebanyakan orang tak pernah mendengarnya.
+
+103
+00:05:09,435 --> 00:05:10,620
+Jadi, siapa pelakunya?
+
+104
+00:05:10,980 --> 00:05:12,447
+Di sebuah pengadilan di Nebraska,
+
+105
+00:05:12,447 --> 00:05:16,011
+jaksa federal sedang menyusun perkara terbesar dari jenis ini.
+
+106
+00:05:16,371 --> 00:05:19,343
+Hingga Februari, 93 orang telah didakwa.
+
+107
+00:05:19,703 --> 00:05:22,814
+Dimulai dengan 54 orang pada Desember 2025.
+
+108
+00:05:22,814 --> 00:05:26,184
+Lalu 31 orang lagi pada Januari. Lalu enam lagi.
+
+109
+00:05:26,544 --> 00:05:33,218
+Departemen Kehakiman mengaitkan perkara ini dengan geng Venezuela yang ditetapkan pemerintah AS sebagai organisasi teroris.
+
+110
+00:05:33,578 --> 00:05:35,043
+Menurut surat dakwaan,
+
+111
+00:05:35,043 --> 00:05:37,721
+para kru bepergian dalam kelompok, dengan beberapa kendaraan.
+
+112
+00:05:38,081 --> 00:05:40,574
+Mereka lebih dulu mengamati sebuah bank atau koperasi kredit.
+
+113
+00:05:40,574 --> 00:05:41,874
+Di mana mesinnya berada.
+
+114
+00:05:41,874 --> 00:05:43,283
+Alarm seperti apa yang dimilikinya.
+
+115
+00:05:43,643 --> 00:05:47,661
+Lalu, menurut jaksa, mereka membuka mesin dan memasang perangkat lunak jahat itu.
+
+116
+00:05:48,021 --> 00:05:52,175
+Kerugian bank dalam perkara itu sejauh ini: lebih dari $6 million.
+
+117
+00:05:52,535 --> 00:05:56,479
+Dan setidaknya $1.7 million lagi yang coba mereka ambil tapi gagal.
+
+118
+00:05:56,839 --> 00:05:59,750
+Setiap percobaan, menurut Departemen Kehakiman,
+
+119
+00:05:59,750 --> 00:06:01,672
+merugikan bank lebih dari $100,000.
+
+120
+00:06:02,032 --> 00:06:06,412
+Dakwaannya termasuk penipuan bank, pembobolan bank, dan perusakan komputer.
+
+121
+00:06:06,772 --> 00:06:11,030
+Hukuman maksimalnya berkisar dari 20 tahun hingga 335.
+
+122
+00:06:11,390 --> 00:06:12,669
+Bukan hanya Nebraska.
+
+123
+00:06:12,669 --> 00:06:15,562
+Awal tahun ini, dua pria ditangkap di Augusta,
+
+124
+00:06:15,562 --> 00:06:18,899
+Maine, setelah apa yang disebut jaksa sebagai percobaan jackpotting.
+
+125
+00:06:19,259 --> 00:06:21,337
+Belum ada satu pun dari ini yang terbukti di pengadilan.
+
+126
+00:06:21,337 --> 00:06:22,227
+Ini masih dakwaan.
+
+127
+00:06:22,227 --> 00:06:24,157
+Setiap orang dari mereka dianggap tidak bersalah.
+
+128
+00:06:26,657 --> 00:06:29,878
+Jadi mengapa trik dari konferensi 2010 masih berhasil?
+
+129
+00:06:30,238 --> 00:06:32,574
+Karena kelemahannya bukan cacat pada satu mesin.
+
+130
+00:06:32,574 --> 00:06:34,374
+Kelemahannya ada pada cara mesin-mesin ini dibuat.
+
+131
+00:06:34,734 --> 00:06:37,995
+Sejak 2018, saran Secret Service sudah tegas.
+
+132
+00:06:37,995 --> 00:06:41,695
+Mesin yang masih memakai Windows XP adalah sasaran paling mudah.
+
+133
+00:06:41,695 --> 00:06:42,448
+Perbarui.
+
+134
+00:06:42,808 --> 00:06:46,799
+Saran FBI kepada bank hampir seperti daftar hal yang dibiarkan terbuka.
+
+135
+00:06:47,159 --> 00:06:49,208
+Kunci yang tidak bisa begitu saja dibeli secara daring.
+
+136
+00:06:49,208 --> 00:06:52,583
+Alarm saat pintu servis terbuka padahal tak ada jadwal.
+
+137
+00:06:52,943 --> 00:06:54,821
+Sensor getaran dan panas.
+
+138
+00:06:54,821 --> 00:06:56,760
+Kamera yang menyimpan rekamannya.
+
+139
+00:06:57,120 --> 00:06:58,759
+Enkripsi komputer di dalamnya.
+
+140
+00:06:58,759 --> 00:07:03,267
+Periksa, setiap kali menyala, bahwa itu masih komputer yang dipasang bank.
+
+141
+00:07:03,627 --> 00:07:06,908
+Dan jika ada yang janggal, matikan mesin sebelum mengeluarkan uang.
+
+142
+00:07:07,268 --> 00:07:10,812
+Latih petugas perawatan mesin agar sadar saat ada yang tidak beres.
+
+143
+00:07:10,812 --> 00:07:12,823
+Dan beri tahu bank lain apa yang Anda lihat.
+
+144
+00:07:13,183 --> 00:07:14,836
+Tak satu pun dari itu teknologi baru.
+
+145
+00:07:14,836 --> 00:07:17,396
+Itu ide yang sama yang ditunjukkan Barnaby Jack di panggung.
+
+146
+00:07:17,396 --> 00:07:19,476
+Jangan percaya apa pun yang berbicara dengan Anda.
+
+147
+00:07:19,836 --> 00:07:22,987
+Jika suatu saat Anda melihat seseorang dengan bagian depan ATM terbuka,
+
+148
+00:07:22,987 --> 00:07:25,325
+dan tak ada mobil bank di dekatnya, itu layak dilaporkan.
+
+149
+00:07:28,425 --> 00:07:30,440
+Jadi, per akhir Desember.
+
+150
+00:07:30,440 --> 00:07:33,530
+1,900 serangan di Amerika Serikat sejak 2020.
+
+151
+00:07:33,890 --> 00:07:36,678
+Lebih dari $20 million dalam satu tahun.
+
+152
+00:07:36,678 --> 00:07:39,251
+93 orang didakwa dalam satu perkara saja.
+
+153
+00:07:39,611 --> 00:07:42,702
+Tak ada rekening nasabah yang dikuras. Hanya mesinnya.
+
+154
+00:07:43,062 --> 00:07:45,332
+Dan di Glendale, pria-pria dalam video itu?
+
+155
+00:07:45,332 --> 00:07:48,738
+Dalam laporan yang kami temukan, belum ada yang didakwa atas kejadian itu.
+
+156
+00:07:49,098 --> 00:07:51,733
+Di suatu tempat, ada swafoto dengan kipas uang kertas.
+
+157
+00:07:51,733 --> 00:07:54,469
+Diambil di depan kamera yang merekam setiap detik.
+
+158
+00:07:54,829 --> 00:07:55,962
+Ini Siphon Files.
+
+159
+00:07:55,962 --> 00:07:58,982
+Setiap klaim dalam video ini punya sumber di deskripsi.

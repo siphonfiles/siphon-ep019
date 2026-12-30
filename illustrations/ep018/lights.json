@@ -1,0 +1,284 @@
+{
+ "a2_atm_inside_safe": [
+  396,
+  332,
+  217,
+  "flicker"
+ ],
+ "a2b_cash_cassettes": [
+  1267,
+  90,
+  70,
+  "slow"
+ ],
+ "a3_computer_board": [
+  1400,
+  101,
+  81,
+  "slow"
+ ],
+ "a4_card_inserted": [
+  1774,
+  85,
+  96,
+  "flicker"
+ ],
+ "a5_dispenser_rollers": [
+  1279,
+  105,
+  102,
+  "flicker"
+ ],
+ "a5b_cable_bundle": [
+  1022,
+  148,
+  99,
+  "flicker"
+ ],
+ "a6_crowbar_safe": [
+  601,
+  74,
+  70,
+  "slow"
+ ],
+ "a7_counting_blur": [
+  1135,
+  32,
+  70,
+  "slow"
+ ],
+ "a8b_receipt_blank": [
+  1449,
+  91,
+  104,
+  "flicker"
+ ],
+ "b2_conference_stage": [
+  1483,
+  295,
+  70,
+  "slow"
+ ],
+ "b2b_cancelled_badge": [
+  1318,
+  35,
+  147,
+  "flicker"
+ ],
+ "b4_network_cable_floor": [
+  1230,
+  66,
+  72,
+  "slow"
+ ],
+ "b5_screen_jackpot_glow": [
+  721,
+  229,
+  220,
+  "flicker"
+ ],
+ "b6_notes_falling_stage": [
+  1626,
+  279,
+  70,
+  "slow"
+ ],
+ "b8_two_machines_spot": [
+  1678,
+  111,
+  99,
+  "flicker"
+ ],
+ "b9_empty_stage_after": [
+  1291,
+  176,
+  70,
+  "slow"
+ ],
+ "d10_small_shop_atm": [
+  846,
+  214,
+  88,
+  "flicker"
+ ],
+ "d1_alert_printout": [
+  1189,
+  75,
+  220,
+  "flicker"
+ ],
+ "d2_map_pins": [
+  1432,
+  520,
+  114,
+  "flicker"
+ ],
+ "d4_cash_cassette_empty": [
+  1028,
+  117,
+  73,
+  "slow"
+ ],
+ "d5_stopwatch_atm": [
+  1087,
+  70,
+  79,
+  "slow"
+ ],
+ "d9_wallet_safe": [
+  866,
+  101,
+  93,
+  "flicker"
+ ],
+ "e10_gavel_block": [
+  1010,
+  81,
+  93,
+  "flicker"
+ ],
+ "e3_indictment_stack": [
+  1249,
+  152,
+  106,
+  "flicker"
+ ],
+ "e7_usb_drive_dark": [
+  1225,
+  78,
+  90,
+  "flicker"
+ ],
+ "e8_ledger_losses": [
+  1472,
+  189,
+  180,
+  "flicker"
+ ],
+ "f5_phone_selfie_glow": [
+  1110,
+  85,
+  72,
+  "slow"
+ ],
+ "h1_old_atm_basement": [
+  1220,
+  203,
+  70,
+  "slow"
+ ],
+ "h4_lock_close": [
+  328,
+  131,
+  82,
+  "slow"
+ ],
+ "h4b_alarm_light": [
+  1175,
+  124,
+  70,
+  "slow"
+ ],
+ "h5_camera_atm": [
+  573,
+  452,
+  220,
+  "flicker"
+ ],
+ "h6_padlock_drive": [
+  1125,
+  114,
+  89,
+  "flicker"
+ ],
+ "h7_power_switch": [
+  439,
+  175,
+  70,
+  "slow"
+ ],
+ "k2_greek_coin": [
+  917,
+  182,
+  101,
+  "flicker"
+ ],
+ "k3_puppet_strings": [
+  1508,
+  235,
+  77,
+  "slow"
+ ],
+ "k3b_phone_text_glow": [
+  933,
+  80,
+  71,
+  "slow"
+ ],
+ "k5_secret_service_desk": [
+  1412,
+  194,
+  70,
+  "slow"
+ ],
+ "k6_pharmacy_atm": [
+  1274,
+  169,
+  70,
+  "slow"
+ ],
+ "k6b_tech_toolbox": [
+  1361,
+  46,
+  98,
+  "flicker"
+ ],
+ "k6c_out_of_service": [
+  1177,
+  112,
+  70,
+  "slow"
+ ],
+ "t2_atm_keypad_close": [
+  1788,
+  201,
+  79,
+  "slow"
+ ],
+ "t3_atm_front_open": [
+  1216,
+  106,
+  70,
+  "slow"
+ ],
+ "t3b_atm_screen_black": [
+  1145,
+  81,
+  70,
+  "slow"
+ ],
+ "t5_cash_slot_notes": [
+  1444,
+  85,
+  98,
+  "flicker"
+ ],
+ "t5b_key_on_hood": [
+  1761,
+  45,
+  70,
+  "slow"
+ ],
+ "t6_untouched_card": [
+  1118,
+  158,
+  132,
+  "flicker"
+ ],
+ "t6b_fbi_style_folder": [
+  618,
+  324,
+  142,
+  "flicker"
+ ]
+}

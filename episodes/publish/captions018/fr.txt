@@ -1,0 +1,159 @@
+Mars, cette année. Une banque à Glendale, dans le Wisconsin.
+Deux hommes s'arrêtent devant son distributeur.
+Aucun des deux n'insère de carte.
+Aucun des deux ne tape de code.
+L'un d'eux ouvre la façade de la machine avec une clé.
+L'écran devient noir.
+Puis il redémarre, comme si de rien n'était.
+Ils repartent.
+Environ une heure plus tard, ils reviennent.
+Et la machine se met à leur donner de l'argent.
+Liasse après liasse.
+L'un d'eux déploie les billets en éventail et prend un selfie.
+Deux hommes, une clé et environ une heure.
+Environ $110,000. Aucun compte n'a été touché.
+Aucune carte n'a été volée.
+Le FBI a un nom pour ça.
+Il appelle ça une nouvelle façon de braquer une banque.
+Et l'an dernier, c'est arrivé plus de 700 fois.
+Pour comprendre comment ça marche,
+il faut oublier à quoi ressemble un distributeur vu de l'extérieur.
+À l'intérieur, ce sont en fait trois choses.
+Un coffre rempli de billets.
+Un mécanisme qui les compte.
+Et un ordinateur ordinaire.
+Beaucoup tournent sous Windows.
+Le même genre de système que celui qui est peut-être sur votre bureau.
+Quand vous insérez votre carte,
+cet ordinateur pose une seule question à votre banque : cette personne a-t-elle le droit de prendre l'argent ?
+Si la banque dit oui, l'ordinateur dit au mécanisme combien de billets compter.
+Les ingénieurs appellent cette couche de commandes XFS.
+C'est un standard commun,
+donc des machines de fabricants différents comprennent les mêmes commandes.
+Le coffre est fait pour résister à un pied-de-biche.
+Le point faible, c'est la conversation entre l'ordinateur et l'argent.
+Parce que le mécanisme ne vérifie pas qui demande.
+Il compte, c'est tout.
+Donc si quelqu'un d'autre donne les ordres, la banque n'est jamais consultée.
+Pas de carte. Pas de compte.
+Aucune transaction que quelqu'un pourrait contester.
+Juste une machine qui fait ce qu'on lui dit.
+L'idée n'est pas nouvelle. À l'été 2010,
+un chercheur en sécurité nommé Barnaby Jack est monté sur une scène à Las Vegas.
+C'était Black Hat, l'une des plus grandes conférences de hacking au monde.
+À côté de lui, deux distributeurs ordinaires.
+Il avait essayé de donner la même conférence un an plus tôt.
+Elle avait été annulée à la dernière minute, après l'objection d'un fabricant de distributeurs.
+Il n'a pas touché au coffre. Il n'a forcé aucune serrure.
+L'une des machines, il l'a atteinte depuis un tout autre endroit, par un réseau.
+L'écran s'est allumé sur un seul mot. Jackpot.
+Une petite mélodie s'est mise à jouer.
+Et les machines se sont mises à cracher de l'argent, devant toute la salle.
+Il ne volait pas. Il avertissait le secteur.
+Les deux fabricants dont il utilisait les machines avaient déjà corrigé les failles qu'il montrait.
+Son message était simple : ces machines font confiance à tout ce qui leur parle.
+Barnaby Jack est mort en 2013.
+À ce moment-là, l'avertissement avait déjà quitté la salle de conférence.
+Cette même année, 2013,
+des chercheurs en sécurité ont trouvé quelque chose de nouveau sur des distributeurs au Mexico.
+Un logiciel malveillant.
+Ils l'ont appelé Ploutus, d'après le dieu grec de la richesse.
+Une fois sur une machine, le mécanisme à billets lui obéissait à lui plutôt qu'à la banque.
+Une version plus récente pouvait recevoir l'ordre de payer par un SMS, envoyé depuis un téléphone.
+Pendant près de cinq ans ensuite,
+il n'y a eu aucun cas confirmé aux États-Unis.
+Puis, en janvier 2018,
+le Secret Service a envoyé un avertissement discret aux banques américaines.
+Les attaques avaient franchi la frontière.
+Pour la première fois, des distributeurs aux États-Unis avaient été vidés de cette façon.
+Selon l'avertissement, les équipes se déguisaient en techniciens de distributeurs.
+Personne ne regarde deux fois un homme qui répare un distributeur.
+Pour les passants, l'écran indiquait juste que la machine était hors service.
+Et lors d'attaques précédentes, disait l'alerte,
+les billets sortaient au rythme de 40 toutes les 23 secondes.
+L'argent allait dans un grand sac.
+Puis les techniciens revenaient récupérer leur matériel.
+Dans ces premiers cas américains,
+selon le Secret Service, plus de $1 million a été pris.
+La méthode avait besoin d'une chose dont la démonstration sur scène se passait.
+Quelqu'un devait se tenir devant la machine.
+C'est exactement ce que montre la caméra de Glendale.
+Pas un hacker dans une pièce sombre à l'autre bout du monde.
+Deux hommes sur un parking, avec une clé.
+En février de cette année, le FBI a envoyé une alerte aux banques de tout le pays.
+Depuis 2020, 1,900 attaques de jackpotting avaient été signalées aux États-Unis.
+Plus de 700 ont eu lieu rien qu'en 2025.
+Cette seule année a coûté aux banques plus de $20 million.
+Sur les affaires qu'il a portées depuis 2021,
+le département de la Justice chiffre les pertes à environ $40 million.
+Selon les mots du FBI, l'argent peut sortir en quelques minutes.
+Et souvent, personne ne s'en rend compte avant qu'il ait disparu.
+Une semaine après Glendale, à Greenfield, une autre ville près de Milwaukee,
+environ $230,000 sont sortis de la machine d'une autre banque.
+Personne n'a dit si les deux étaient liés.
+Au Texas, dans un seul comté, plus de $236,000 sont partis de la même façon.
+Le soir du Nouvel An 2025, selon le parquet,
+une machine à Norwich, dans le Connecticut, a aussi été visée.
+Et voici la partie que les gens comprennent mal.
+Si vous avez utilisé l'une de ces machines, votre argent n'a jamais été en danger.
+Le jackpotting ne prend pas l'argent des comptes.
+Il le prend dans la machine.
+C'est la banque qui paie, ou le petit commerce propriétaire de la machine.
+Et c'est aussi pour ça que la plupart des gens n'en ont jamais entendu parler.
+Alors, qui fait ça ?
+Dans un tribunal du Nebraska,
+des procureurs fédéraux montent la plus grosse affaire de ce genre.
+En février, 93 personnes avaient été inculpées.
+Ça a commencé avec 54 en décembre 2025.
+Puis 31 de plus en janvier. Puis six de plus.
+Le département de la Justice relie l'affaire à un gang vénézuélien que le gouvernement américain a désigné comme organisation terroriste.
+Selon les actes d'accusation,
+les équipes se déplaçaient en groupes, avec plusieurs véhicules.
+Elles repéraient d'abord une banque ou une coopérative de crédit.
+Où se trouvait la machine.
+Quel genre d'alarme elle avait.
+Puis, selon le parquet, elles ouvraient la machine et y installaient le logiciel malveillant.
+Les pertes des banques dans cette affaire, jusqu'ici : plus de $6 million.
+Et au moins $1.7 million de plus qu'ils ont tenté de prendre sans y parvenir.
+Chaque tentative, selon le département de la Justice,
+a coûté à la banque plus de $100,000.
+Les chefs d'accusation incluent fraude bancaire, cambriolage de banque et dommages informatiques.
+Les peines maximales vont de 20 ans à 335.
+Il n'y a pas que le Nebraska.
+Plus tôt cette année, deux hommes ont été arrêtés à Augusta,
+dans le Maine, après ce que le parquet appelle une tentative de jackpotting.
+Rien de tout cela n'a encore été prouvé devant un tribunal.
+Ce sont des accusations.
+Chacun d'eux est présumé innocent.
+Alors pourquoi une astuce d'une conférence de 2010 marche-t-elle encore ?
+Parce que la faiblesse n'est pas un défaut d'une seule machine.
+Elle tient à la façon dont ces machines sont construites.
+Dès 2018, le conseil du Secret Service était sans détour.
+Les machines qui tournaient encore sous Windows XP étaient les cibles les plus faciles.
+Mettez-les à jour.
+Le conseil du FBI aux banques se lit presque comme la liste de ce qui est resté ouvert.
+Des serrures qu'on ne peut pas simplement acheter en ligne.
+Une alarme quand la porte de service s'ouvre sans intervention prévue.
+Des capteurs de vibration et de chaleur.
+Des caméras qui conservent leurs images.
+Chiffrer l'ordinateur à l'intérieur.
+Vérifier, à chaque démarrage, que c'est toujours l'ordinateur installé par la banque.
+Et si quelque chose semble anormal, éteindre la machine avant qu'elle ne paie.
+Former ceux qui entretiennent les machines à remarquer quand quelque chose cloche.
+Et dire aux autres banques ce qu'on a vu.
+Rien de tout ça n'est une technologie nouvelle.
+C'est la même idée que Barnaby Jack a montrée sur scène.
+Ne faites pas confiance à tout ce qui vous parle.
+Si un jour vous voyez quelqu'un avec la façade d'un distributeur ouverte,
+et aucune camionnette de la banque en vue, ça vaut un appel.
+Donc, à la fin décembre.
+1,900 attaques aux États-Unis depuis 2020.
+Plus de $20 million en une seule année.
+93 personnes inculpées dans une seule affaire.
+Aucun compte client vidé. Juste les machines.
+Et à Glendale, les hommes de la vidéo ?
+Dans les articles que nous avons trouvés, personne n'a encore été inculpé pour ça.
+Quelque part, il y a un selfie avec un éventail de billets.
+Pris devant une caméra qui a enregistré chaque seconde.
+Ici Siphon Files.
+Chaque affirmation de cette vidéo est sourcée dans la description.

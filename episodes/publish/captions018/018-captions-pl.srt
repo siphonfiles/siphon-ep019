@@ -1,0 +1,635 @@
+1
+00:00:00,600 --> 00:00:03,615
+Marzec tego roku. Bank w Glendale w stanie Wisconsin.
+
+2
+00:00:03,615 --> 00:00:05,876
+Dwóch mężczyzn podjeżdża pod jego bankomat.
+
+3
+00:00:06,236 --> 00:00:08,001
+Żaden z nich nie wkłada karty.
+
+4
+00:00:08,001 --> 00:00:09,595
+Żaden z nich nie wpisuje PIN-u.
+
+5
+00:00:09,955 --> 00:00:12,790
+Jeden otwiera przód maszyny kluczem.
+
+6
+00:00:12,790 --> 00:00:13,945
+Ekran robi się czarny.
+
+7
+00:00:13,945 --> 00:00:16,308
+Potem uruchamia się ponownie, jakby nic się nie stało.
+
+8
+00:00:16,668 --> 00:00:17,600
+Odjeżdżają.
+
+9
+00:00:17,600 --> 00:00:19,696
+Mniej więcej godzinę później wracają.
+
+10
+00:00:20,056 --> 00:00:22,461
+A maszyna zaczyna wydawać im pieniądze.
+
+11
+00:00:22,461 --> 00:00:23,491
+Plik za plikiem.
+
+12
+00:00:23,491 --> 00:00:26,354
+Jeden z nich rozkłada banknoty w wachlarz i robi sobie selfie.
+
+13
+00:00:26,714 --> 00:00:29,176
+Dwóch mężczyzn, klucz i mniej więcej godzina.
+
+14
+00:00:29,536 --> 00:00:33,226
+Około $110,000. Żadne konto nie zostało naruszone.
+
+15
+00:00:33,226 --> 00:00:35,188
+Żadna karta nie została skradziona.
+
+16
+00:00:35,548 --> 00:00:37,193
+FBI ma na to nazwę.
+
+17
+00:00:37,193 --> 00:00:39,307
+Nazywa to nowym sposobem na obrabowanie banku.
+
+18
+00:00:39,307 --> 00:00:42,068
+A w zeszłym roku zdarzyło się to ponad 700 razy.
+
+19
+00:00:47,318 --> 00:00:48,788
+Żeby zrozumieć, jak to działa,
+
+20
+00:00:48,788 --> 00:00:52,185
+trzeba zapomnieć, jak bankomat wygląda z zewnątrz.
+
+21
+00:00:52,545 --> 00:00:54,500
+W środku to tak naprawdę trzy rzeczy.
+
+22
+00:00:54,500 --> 00:00:55,744
+Sejf pełen banknotów.
+
+23
+00:00:55,744 --> 00:00:57,699
+Mechanizm, który je odlicza.
+
+24
+00:00:57,699 --> 00:00:59,180
+I zwykły komputer.
+
+25
+00:00:59,540 --> 00:01:00,847
+Wiele z nich działa na Windows.
+
+26
+00:01:00,847 --> 00:01:03,513
+Ten sam rodzaj systemu, który może stać na twoim biurku.
+
+27
+00:01:03,873 --> 00:01:05,197
+Kiedy wkładasz kartę,
+
+28
+00:01:05,197 --> 00:01:09,473
+ten komputer zadaje twojemu bankowi jedno pytanie: czy ta osoba może dostać pieniądze?
+
+29
+00:01:09,833 --> 00:01:13,972
+Jeśli bank mówi tak, komputer mówi mechanizmowi, ile banknotów odliczyć.
+
+30
+00:01:14,332 --> 00:01:16,745
+Inżynierowie nazywają tę warstwę poleceń XFS.
+
+31
+00:01:16,745 --> 00:01:18,132
+To wspólny standard,
+
+32
+00:01:18,132 --> 00:01:21,932
+więc maszyny różnych producentów rozumieją te same polecenia.
+
+33
+00:01:22,292 --> 00:01:24,094
+Sejf jest zbudowany, żeby wytrzymać łom.
+
+34
+00:01:24,094 --> 00:01:27,549
+Słabym punktem jest rozmowa między komputerem a pieniędzmi.
+
+35
+00:01:27,909 --> 00:01:30,547
+Bo mechanizm nie sprawdza, kto prosi.
+
+36
+00:01:30,547 --> 00:01:31,355
+Po prostu liczy.
+
+37
+00:01:31,715 --> 00:01:35,850
+Więc jeśli polecenia wydaje ktoś inny, bank w ogóle nie zostaje zapytany.
+
+38
+00:01:36,210 --> 00:01:37,408
+Bez karty. Bez konta.
+
+39
+00:01:37,408 --> 00:01:39,625
+Bez transakcji, którą ktoś mógłby zakwestionować.
+
+40
+00:01:39,625 --> 00:01:41,901
+Tylko maszyna, która robi, co jej kazano.
+
+41
+00:01:44,401 --> 00:01:46,926
+Ten pomysł nie jest nowy. Latem 2010 roku
+
+42
+00:01:46,926 --> 00:01:51,376
+badacz bezpieczeństwa Barnaby Jack wszedł na scenę w Las Vegas.
+
+43
+00:01:51,736 --> 00:01:55,781
+To była Black Hat, jedna z największych konferencji hakerskich na świecie.
+
+44
+00:01:55,781 --> 00:01:58,034
+Obok niego dwa zwykłe bankomaty.
+
+45
+00:01:58,394 --> 00:02:01,231
+Ten sam wykład próbował wygłosić rok wcześniej.
+
+46
+00:02:01,231 --> 00:02:04,748
+Odwołano go w ostatniej chwili, po sprzeciwie producenta bankomatów.
+
+47
+00:02:05,108 --> 00:02:07,736
+Nie dotknął sejfu. Nie wyłamał żadnego zamka.
+
+48
+00:02:08,096 --> 00:02:11,890
+Do jednej z maszyn dostał się z zupełnie innego miejsca, przez sieć.
+
+49
+00:02:12,250 --> 00:02:15,090
+Na ekranie pojawiło się jedno słowo. Jackpot.
+
+50
+00:02:15,090 --> 00:02:16,942
+Zaczęła grać melodyjka.
+
+51
+00:02:17,302 --> 00:02:20,822
+A maszyny zaczęły wypluwać pieniądze na oczach całej sali.
+
+52
+00:02:21,182 --> 00:02:23,768
+Nie kradł. Ostrzegał branżę.
+
+53
+00:02:24,128 --> 00:02:27,772
+Dwaj producenci, których maszyn użył, już naprawili pokazane luki.
+
+54
+00:02:28,132 --> 00:02:31,980
+Jego przesłanie było proste: te maszyny ufają wszystkiemu, co z nimi rozmawia.
+
+55
+00:02:32,340 --> 00:02:33,937
+Barnaby Jack zmarł w 2013 roku.
+
+56
+00:02:33,937 --> 00:02:37,499
+Do tego czasu ostrzeżenie dawno opuściło salę konferencyjną.
+
+57
+00:02:39,999 --> 00:02:41,379
+W tym samym roku, 2013,
+
+58
+00:02:41,379 --> 00:02:45,849
+badacze bezpieczeństwa znaleźli coś nowego w bankomatach w Mexico.
+
+59
+00:02:46,209 --> 00:02:47,212
+Złośliwe oprogramowanie.
+
+60
+00:02:47,212 --> 00:02:50,064
+Nazwali je Ploutus, od greckiego boga bogactwa.
+
+61
+00:02:50,424 --> 00:02:54,501
+Gdy już trafiło na maszynę, mechanizm pieniędzy słuchał jego, a nie banku.
+
+62
+00:02:54,861 --> 00:02:58,998
+Późniejszą wersję można było zmusić do wypłaty SMS-em wysłanym z telefonu.
+
+63
+00:02:59,358 --> 00:03:01,149
+Przez prawie pięć lat potem
+
+64
+00:03:01,149 --> 00:03:04,296
+nie było ani jednego potwierdzonego przypadku w Stanach Zjednoczonych.
+
+65
+00:03:04,656 --> 00:03:06,058
+Potem, w styczniu 2018 roku,
+
+66
+00:03:06,058 --> 00:03:09,944
+Secret Service wysłał dyskretne ostrzeżenie do amerykańskich banków.
+
+67
+00:03:10,304 --> 00:03:11,938
+Ataki przekroczyły granicę.
+
+68
+00:03:11,938 --> 00:03:15,720
+Po raz pierwszy bankomaty w Stanach Zjednoczonych zostały opróżnione w ten sposób.
+
+69
+00:03:16,080 --> 00:03:19,494
+Według ostrzeżenia ekipy przebierały się za techników bankomatów.
+
+70
+00:03:19,494 --> 00:03:22,204
+Nikt nie patrzy dwa razy na człowieka, który naprawia bankomat.
+
+71
+00:03:22,564 --> 00:03:26,665
+Dla przechodniów ekran pokazywał tylko, że maszyna jest nieczynna.
+
+72
+00:03:27,025 --> 00:03:29,736
+A przy wcześniejszych atakach, jak głosił alert,
+
+73
+00:03:29,736 --> 00:03:32,656
+banknoty wychodziły w tempie 40 co 23 sekundy.
+
+74
+00:03:33,016 --> 00:03:34,509
+Gotówka trafiała do dużej torby.
+
+75
+00:03:34,509 --> 00:03:37,301
+Potem technicy wracali po swój sprzęt.
+
+76
+00:03:37,661 --> 00:03:39,417
+W tych pierwszych amerykańskich przypadkach,
+
+77
+00:03:39,417 --> 00:03:42,696
+według Secret Service, zabrano ponad $1 million.
+
+78
+00:03:43,056 --> 00:03:45,659
+Metoda wymagała czegoś, czego pokaz na scenie nie wymagał.
+
+79
+00:03:45,659 --> 00:03:47,586
+Ktoś musiał stać przy maszynie.
+
+80
+00:03:47,946 --> 00:03:50,583
+Dokładnie to pokazuje kamera w Glendale.
+
+81
+00:03:50,943 --> 00:03:54,257
+Nie haker w ciemnym pokoju na drugim końcu świata.
+
+82
+00:03:54,257 --> 00:03:56,166
+Dwóch mężczyzn na parkingu, z kluczem.
+
+83
+00:03:58,666 --> 00:04:03,101
+W lutym tego roku FBI wysłało alert do banków w całym kraju.
+
+84
+00:04:03,461 --> 00:04:08,765
+Od 2020 roku w Stanach Zjednoczonych zgłoszono 1,900 ataków typu jackpotting.
+
+85
+00:04:09,125 --> 00:04:12,475
+Ponad 700 z nich miało miejsce w samym 2025 roku.
+
+86
+00:04:12,835 --> 00:04:15,768
+Ten jeden rok kosztował banki ponad $20 million.
+
+87
+00:04:16,128 --> 00:04:18,830
+W sprawach, które wniósł od 2021 roku,
+
+88
+00:04:18,830 --> 00:04:22,726
+Departament Sprawiedliwości szacuje straty na około $40 million.
+
+89
+00:04:23,086 --> 00:04:26,490
+Słowami FBI: gotówka może wyjść w kilka minut.
+
+90
+00:04:26,490 --> 00:04:29,188
+I często nikt tego nie zauważa, dopóki jej nie ma.
+
+91
+00:04:29,548 --> 00:04:33,906
+Tydzień po Glendale, w Greenfield, innym miasteczku pod Milwaukee,
+
+92
+00:04:33,906 --> 00:04:37,208
+z maszyny innego banku wyszło około $230,000.
+
+93
+00:04:37,568 --> 00:04:39,897
+Nikt nie powiedział, czy te dwie sprawy są powiązane.
+
+94
+00:04:40,257 --> 00:04:45,153
+W Teksasie, w jednym hrabstwie, w ten sam sposób zniknęło ponad $236,000.
+
+95
+00:04:45,513 --> 00:04:48,248
+W sylwestra 2025 roku, jak twierdzą prokuratorzy,
+
+96
+00:04:48,248 --> 00:04:51,393
+zaatakowano też maszynę w Norwich w stanie Connecticut.
+
+97
+00:04:51,753 --> 00:04:53,643
+A oto część, którą ludzie rozumieją źle.
+
+98
+00:04:53,643 --> 00:04:57,013
+Jeśli korzystałeś z jednej z tych maszyn, twoje pieniądze nigdy nie były zagrożone.
+
+99
+00:04:57,373 --> 00:04:59,671
+Jackpotting nie zabiera pieniędzy z kont.
+
+100
+00:04:59,671 --> 00:05:01,153
+Zabiera je z maszyny.
+
+101
+00:05:01,153 --> 00:05:04,217
+Płaci bank albo mała firma, do której należy maszyna.
+
+102
+00:05:04,577 --> 00:05:06,935
+I właśnie dlatego większość ludzi nigdy o tym nie słyszała.
+
+103
+00:05:09,435 --> 00:05:10,620
+Kto więc za tym stoi?
+
+104
+00:05:10,980 --> 00:05:12,447
+W sądzie w Nebrasce
+
+105
+00:05:12,447 --> 00:05:16,011
+prokuratorzy federalni budują największą sprawę tego typu.
+
+106
+00:05:16,371 --> 00:05:19,343
+Do lutego oskarżono 93 osoby.
+
+107
+00:05:19,703 --> 00:05:22,814
+Zaczęło się od 54 w grudniu 2025 roku.
+
+108
+00:05:22,814 --> 00:05:26,184
+Potem kolejne 31 w styczniu. Potem jeszcze sześć.
+
+109
+00:05:26,544 --> 00:05:33,218
+Departament Sprawiedliwości wiąże sprawę z wenezuelskim gangiem, który rząd USA uznał za organizację terrorystyczną.
+
+110
+00:05:33,578 --> 00:05:35,043
+Według aktów oskarżenia
+
+111
+00:05:35,043 --> 00:05:37,721
+ekipy podróżowały w grupach, kilkoma pojazdami.
+
+112
+00:05:38,081 --> 00:05:40,574
+Najpierw przyglądały się bankowi albo unii kredytowej.
+
+113
+00:05:40,574 --> 00:05:41,874
+Gdzie stała maszyna.
+
+114
+00:05:41,874 --> 00:05:43,283
+Jaki miała alarm.
+
+115
+00:05:43,643 --> 00:05:47,661
+Potem, jak twierdzą prokuratorzy, otwierały maszynę i instalowały na niej złośliwe oprogramowanie.
+
+116
+00:05:48,021 --> 00:05:52,175
+Straty banków w tej sprawie do tej pory: ponad $6 million.
+
+117
+00:05:52,535 --> 00:05:56,479
+I co najmniej $1.7 million więcej, które próbowali zabrać, ale im się nie udało.
+
+118
+00:05:56,839 --> 00:05:59,750
+Każda próba, według Departamentu Sprawiedliwości,
+
+119
+00:05:59,750 --> 00:06:01,672
+kosztowała bank ponad $100,000.
+
+120
+00:06:02,032 --> 00:06:06,412
+Zarzuty obejmują oszustwo bankowe, włamanie do banku i niszczenie komputerów.
+
+121
+00:06:06,772 --> 00:06:11,030
+Maksymalne kary sięgają od 20 lat do 335.
+
+122
+00:06:11,390 --> 00:06:12,669
+To nie tylko Nebraska.
+
+123
+00:06:12,669 --> 00:06:15,562
+Na początku tego roku dwóch mężczyzn zatrzymano w Augusta,
+
+124
+00:06:15,562 --> 00:06:18,899
+w stanie Maine, po tym, co prokuratorzy nazywają próbą jackpottingu.
+
+125
+00:06:19,259 --> 00:06:21,337
+Nic z tego nie zostało jeszcze udowodnione w sądzie.
+
+126
+00:06:21,337 --> 00:06:22,227
+To są zarzuty.
+
+127
+00:06:22,227 --> 00:06:24,157
+Każdego z nich obowiązuje domniemanie niewinności.
+
+128
+00:06:26,657 --> 00:06:29,878
+Dlaczego więc sztuczka z konferencji z 2010 roku wciąż działa?
+
+129
+00:06:30,238 --> 00:06:32,574
+Bo słabość to nie błąd jednej maszyny.
+
+130
+00:06:32,574 --> 00:06:34,374
+Tkwi w tym, jak te maszyny są zbudowane.
+
+131
+00:06:34,734 --> 00:06:37,995
+Już w 2018 roku rada Secret Service była dosadna.
+
+132
+00:06:37,995 --> 00:06:41,695
+Maszyny wciąż działające na Windows XP były najłatwiejszymi celami.
+
+133
+00:06:41,695 --> 00:06:42,448
+Zaktualizujcie je.
+
+134
+00:06:42,808 --> 00:06:46,799
+Rada FBI dla banków brzmi niemal jak lista tego, co zostało otwarte.
+
+135
+00:06:47,159 --> 00:06:49,208
+Zamki, których nie da się po prostu kupić w internecie.
+
+136
+00:06:49,208 --> 00:06:52,583
+Alarm, gdy drzwi serwisowe się otwierają, a nikt nie był umówiony.
+
+137
+00:06:52,943 --> 00:06:54,821
+Czujniki wibracji i ciepła.
+
+138
+00:06:54,821 --> 00:06:56,760
+Kamery, które zachowują nagrania.
+
+139
+00:06:57,120 --> 00:06:58,759
+Szyfrować komputer w środku.
+
+140
+00:06:58,759 --> 00:07:03,267
+Sprawdzać przy każdym uruchomieniu, czy to wciąż komputer zainstalowany przez bank.
+
+141
+00:07:03,627 --> 00:07:06,908
+A jeśli coś wygląda źle, wyłączyć maszynę, zanim wypłaci.
+
+142
+00:07:07,268 --> 00:07:10,812
+Szkolić serwisantów, żeby zauważali, gdy coś jest nie tak.
+
+143
+00:07:10,812 --> 00:07:12,823
+I mówić innym bankom, co się widziało.
+
+144
+00:07:13,183 --> 00:07:14,836
+Nic z tego nie jest nową technologią.
+
+145
+00:07:14,836 --> 00:07:17,396
+To ten sam pomysł, który Barnaby Jack pokazał na scenie.
+
+146
+00:07:17,396 --> 00:07:19,476
+Nie ufaj wszystkiemu, co do ciebie mówi.
+
+147
+00:07:19,836 --> 00:07:22,987
+Jeśli kiedyś zobaczysz kogoś z otwartym przodem bankomatu,
+
+148
+00:07:22,987 --> 00:07:25,325
+a w pobliżu nie ma żadnego busa banku, warto zadzwonić.
+
+149
+00:07:28,425 --> 00:07:30,440
+A więc, stan na koniec grudnia.
+
+150
+00:07:30,440 --> 00:07:33,530
+1,900 ataków w Stanach Zjednoczonych od 2020 roku.
+
+151
+00:07:33,890 --> 00:07:36,678
+Ponad $20 million w jednym roku.
+
+152
+00:07:36,678 --> 00:07:39,251
+93 osoby oskarżone w jednej tylko sprawie.
+
+153
+00:07:39,611 --> 00:07:42,702
+Żadne konto klienta nie zostało opróżnione. Tylko maszyny.
+
+154
+00:07:43,062 --> 00:07:45,332
+A w Glendale, mężczyźni z nagrania?
+
+155
+00:07:45,332 --> 00:07:48,738
+W relacjach, które znaleźliśmy, nikogo jeszcze za to nie oskarżono.
+
+156
+00:07:49,098 --> 00:07:51,733
+Gdzieś istnieje selfie z wachlarzem banknotów.
+
+157
+00:07:51,733 --> 00:07:54,469
+Zrobione przed kamerą, która nagrała każdą sekundę.
+
+158
+00:07:54,829 --> 00:07:55,962
+To jest Siphon Files.
+
+159
+00:07:55,962 --> 00:07:58,982
+Każde twierdzenie w tym filmie ma źródło w opisie.

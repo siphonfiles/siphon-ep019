@@ -1,0 +1,636 @@
+1
+00:00:00,600 --> 00:00:03,615
+March, this year. A bank in Glendale, Wisconsin.
+
+2
+00:00:03,615 --> 00:00:05,876
+Two men pull up to its cash machine.
+
+3
+00:00:06,236 --> 00:00:08,001
+Neither of them puts in a card.
+
+4
+00:00:08,001 --> 00:00:09,595
+Neither of them types a PIN.
+
+5
+00:00:09,955 --> 00:00:12,790
+One of them opens the front of the machine with a key.
+
+6
+00:00:12,790 --> 00:00:13,945
+The screen goes black.
+
+7
+00:00:13,945 --> 00:00:16,308
+Then it starts again, as if nothing happened.
+
+8
+00:00:16,668 --> 00:00:17,600
+They drive away.
+
+9
+00:00:17,600 --> 00:00:19,696
+About an hour later, they come back.
+
+10
+00:00:20,056 --> 00:00:22,461
+And the machine starts handing them money.
+
+11
+00:00:22,461 --> 00:00:23,491
+Stack after stack.
+
+12
+00:00:23,491 --> 00:00:26,354
+One of them fans the notes out and takes a selfie.
+
+13
+00:00:26,714 --> 00:00:29,176
+Two men, a key, and about an hour.
+
+14
+00:00:29,536 --> 00:00:33,226
+Roughly $110,000. Nobody's account was touched.
+
+15
+00:00:33,226 --> 00:00:35,188
+Nobody's card was stolen.
+
+16
+00:00:35,548 --> 00:00:37,193
+The FBI has a name for this.
+
+17
+00:00:37,193 --> 00:00:39,307
+It calls it a new way to rob a bank.
+
+18
+00:00:39,307 --> 00:00:42,068
+And last year, it happened more than 700 times.
+
+19
+00:00:47,318 --> 00:00:48,788
+To understand how this works,
+
+20
+00:00:48,788 --> 00:00:52,185
+you have to forget what a cash machine looks like from the outside.
+
+21
+00:00:52,545 --> 00:00:54,500
+Inside, it's really three things.
+
+22
+00:00:54,500 --> 00:00:55,744
+A safe full of notes.
+
+23
+00:00:55,744 --> 00:00:57,699
+A mechanism that counts them out.
+
+24
+00:00:57,699 --> 00:00:59,180
+And an ordinary computer.
+
+25
+00:00:59,540 --> 00:01:00,847
+Many of them run Windows.
+
+26
+00:01:00,847 --> 00:01:03,513
+The same kind of system that might be on your desk.
+
+27
+00:01:03,873 --> 00:01:05,197
+When you put your card in,
+
+28
+00:01:05,197 --> 00:01:09,473
+that computer asks your bank one question: is this person allowed to have the money?
+
+29
+00:01:09,833 --> 00:01:13,972
+If the bank says yes, the computer tells the mechanism how many notes to count.
+
+30
+00:01:14,332 --> 00:01:16,745
+Engineers call that layer of orders XFS.
+
+31
+00:01:16,745 --> 00:01:18,132
+It's a shared standard,
+
+32
+00:01:18,132 --> 00:01:21,932
+so machines from different makers understand the same commands.
+
+33
+00:01:22,292 --> 00:01:24,094
+The safe is built to stop a crowbar.
+
+34
+00:01:24,094 --> 00:01:27,549
+The weak point is the conversation between the computer and the cash.
+
+35
+00:01:27,909 --> 00:01:30,547
+Because the mechanism doesn't check who's asking.
+
+36
+00:01:30,547 --> 00:01:31,355
+It just counts.
+
+37
+00:01:31,715 --> 00:01:35,850
+So if someone else is giving the orders, the bank never gets asked at all.
+
+38
+00:01:36,210 --> 00:01:37,408
+No card. No account.
+
+39
+00:01:37,408 --> 00:01:39,625
+No transaction for anyone to dispute.
+
+40
+00:01:39,625 --> 00:01:41,901
+Just a machine doing what it was told.
+
+41
+00:01:44,401 --> 00:01:46,926
+The idea isn't new. In the summer of 2010,
+
+42
+00:01:46,926 --> 00:01:51,376
+a security researcher named Barnaby Jack walked onto a stage in Las Vegas.
+
+43
+00:01:51,736 --> 00:01:55,781
+It was Black Hat, one of the biggest hacking conferences in the world.
+
+44
+00:01:55,781 --> 00:01:58,034
+Beside him, two ordinary cash machines.
+
+45
+00:01:58,394 --> 00:02:01,231
+He had tried to give the same talk a year earlier.
+
+46
+00:02:01,231 --> 00:02:04,748
+It was pulled at the last minute, after an ATM maker objected.
+
+47
+00:02:05,108 --> 00:02:07,736
+He didn't touch the safe. He didn't pick a lock.
+
+48
+00:02:08,096 --> 00:02:11,890
+One of the machines, he reached from somewhere else entirely, over a network.
+
+49
+00:02:12,250 --> 00:02:15,090
+The screen lit up with a single word. Jackpot.
+
+50
+00:02:15,090 --> 00:02:16,942
+A little tune started playing.
+
+51
+00:02:17,302 --> 00:02:20,822
+And the machines began to spit out money, in front of the whole room.
+
+52
+00:02:21,182 --> 00:02:23,768
+He wasn't stealing. He was warning the industry.
+
+53
+00:02:24,128 --> 00:02:27,772
+The two makers whose machines he used had already fixed the flaws he showed.
+
+54
+00:02:28,132 --> 00:02:31,980
+His message was simple: these machines trust whatever is talking to them.
+
+55
+00:02:32,340 --> 00:02:33,937
+Barnaby Jack died in 2013.
+
+56
+00:02:33,937 --> 00:02:37,499
+By then, the warning had already left the conference hall.
+
+57
+00:02:39,999 --> 00:02:41,379
+That same year, 2013,
+
+58
+00:02:41,379 --> 00:02:45,849
+security researchers found something new on cash machines in Mexico.
+
+59
+00:02:46,209 --> 00:02:47,212
+A piece of malware.
+
+60
+00:02:47,212 --> 00:02:50,064
+They called it Ploutus, after the Greek god of wealth.
+
+61
+00:02:50,424 --> 00:02:54,501
+Once it was on a machine, the cash mechanism answered to it instead of the bank.
+
+62
+00:02:54,861 --> 00:02:58,998
+A later version could be told to pay out by a text message, sent from a phone.
+
+63
+00:02:59,358 --> 00:03:01,149
+For almost five years after that,
+
+64
+00:03:01,149 --> 00:03:04,296
+there wasn't a single confirmed case in the United States.
+
+65
+00:03:04,656 --> 00:03:06,058
+Then, in January 2018,
+
+66
+00:03:06,058 --> 00:03:09,944
+the US Secret Service sent a quiet warning to American banks.
+
+67
+00:03:10,304 --> 00:03:11,938
+The attacks had crossed the border.
+
+68
+00:03:11,938 --> 00:03:15,720
+For the first time, cash machines in the United States had been emptied this way.
+
+69
+00:03:16,080 --> 00:03:19,494
+According to the warning, the crews dressed as ATM technicians.
+
+70
+00:03:19,494 --> 00:03:22,204
+Nobody looks twice at a man fixing a cash machine.
+
+71
+00:03:22,564 --> 00:03:26,665
+To anyone walking past, the screen just said the machine was out of service.
+
+72
+00:03:27,025 --> 00:03:29,736
+And in earlier attacks, the alert said,
+
+73
+00:03:29,736 --> 00:03:32,656
+the notes came out at 40 every 23 seconds.
+
+74
+00:03:33,016 --> 00:03:34,509
+The cash went into a large bag.
+
+75
+00:03:34,509 --> 00:03:37,301
+Then the technicians came back to collect their equipment.
+
+76
+00:03:37,661 --> 00:03:39,417
+In those first American cases,
+
+77
+00:03:39,417 --> 00:03:42,696
+the Secret Service said, more than $1 million was taken.
+
+78
+00:03:43,056 --> 00:03:45,659
+The method needed one thing the stage show didn't.
+
+79
+00:03:45,659 --> 00:03:47,586
+Somebody had to stand at the machine.
+
+80
+00:03:47,946 --> 00:03:50,583
+Which is exactly what the camera in Glendale shows.
+
+81
+00:03:50,943 --> 00:03:54,257
+Not a hacker in a dark room on the other side of the world.
+
+82
+00:03:54,257 --> 00:03:56,166
+Two men in a car park, with a key.
+
+83
+00:03:58,666 --> 00:04:03,101
+In February this year, the FBI put out an alert to banks across the country.
+
+84
+00:04:03,461 --> 00:04:08,765
+Since 2020, 1,900 jackpotting attacks had been reported in the United States.
+
+85
+00:04:09,125 --> 00:04:12,475
+More than 700 of them happened in 2025 alone.
+
+86
+00:04:12,835 --> 00:04:15,768
+That one year cost banks more than $20 million.
+
+87
+00:04:16,128 --> 00:04:18,830
+Across the cases it has brought since 2021,
+
+88
+00:04:18,830 --> 00:04:22,726
+the Justice Department puts the losses at roughly $40 million.
+
+89
+00:04:23,086 --> 00:04:26,490
+In the FBI's words, the cash can come out in minutes.
+
+90
+00:04:26,490 --> 00:04:29,188
+And often, nobody notices until it's gone.
+
+91
+00:04:29,548 --> 00:04:33,906
+A week after Glendale, in Greenfield, another town near Milwaukee,
+
+92
+00:04:33,906 --> 00:04:37,208
+about $230,000 came out of another bank's machine.
+
+93
+00:04:37,568 --> 00:04:39,897
+Nobody has said whether the two were connected.
+
+94
+00:04:40,257 --> 00:04:45,153
+In Texas, across one county, more than $236,000 went the same way.
+
+95
+00:04:45,513 --> 00:04:48,248
+On New Year's Eve 2025, prosecutors say,
+
+96
+00:04:48,248 --> 00:04:51,393
+a machine in Norwich, Connecticut was hit too.
+
+97
+00:04:51,753 --> 00:04:53,643
+And here's the part people get wrong.
+
+98
+00:04:53,643 --> 00:04:57,013
+If you used one of those machines, your money was never in danger.
+
+99
+00:04:57,373 --> 00:04:59,671
+Jackpotting doesn't take money from accounts.
+
+100
+00:04:59,671 --> 00:05:01,153
+It takes it from the machine.
+
+101
+00:05:01,153 --> 00:05:04,217
+The bank, or the small business that owns the machine, pays.
+
+102
+00:05:04,577 --> 00:05:06,935
+Which is also why most people have never heard of it.
+
+103
+00:05:09,435 --> 00:05:10,620
+So who is doing this?
+
+104
+00:05:10,980 --> 00:05:12,447
+In a courthouse in Nebraska,
+
+105
+00:05:12,447 --> 00:05:16,011
+federal prosecutors have been building the biggest case of its kind.
+
+106
+00:05:16,371 --> 00:05:19,343
+By February, 93 people had been charged.
+
+107
+00:05:19,703 --> 00:05:22,814
+It started with 54 in December 2025.
+
+108
+00:05:22,814 --> 00:05:26,184
+Then 31 more in January. Then six more.
+
+109
+00:05:26,544 --> 00:05:33,218
+The Justice Department links the case to a Venezuelan gang that the US government has designated a terrorist organisation.
+
+110
+00:05:33,578 --> 00:05:35,043
+According to the indictments,
+
+111
+00:05:35,043 --> 00:05:37,721
+the crews travelled in groups, with several vehicles.
+
+112
+00:05:38,081 --> 00:05:40,574
+They'd look at a bank or a credit union first.
+
+113
+00:05:40,574 --> 00:05:41,874
+Where the machine stood.
+
+114
+00:05:41,874 --> 00:05:43,283
+What kind of alarm it had.
+
+115
+00:05:43,643 --> 00:05:47,661
+Then, prosecutors allege, they opened the machine and put the malware on it.
+
+116
+00:05:48,021 --> 00:05:52,175
+The losses to the banks in that case, so far: more than $6 million.
+
+117
+00:05:52,535 --> 00:05:56,479
+And at least $1.7 million more that they tried to take and didn't get.
+
+118
+00:05:56,839 --> 00:05:59,750
+Each attempt, according to the Justice Department,
+
+119
+00:05:59,750 --> 00:06:01,672
+cost the bank more than $100,000.
+
+120
+00:06:02,032 --> 00:06:06,412
+The charges include bank fraud, bank burglary and damage to computers.
+
+121
+00:06:06,772 --> 00:06:11,030
+The maximum sentences run from 20 years to 335.
+
+122
+00:06:11,390 --> 00:06:12,669
+It isn't only Nebraska.
+
+123
+00:06:12,669 --> 00:06:15,562
+Earlier this year, two men were arrested in Augusta,
+
+124
+00:06:15,562 --> 00:06:18,899
+Maine, after what prosecutors call an attempted jackpotting.
+
+125
+00:06:19,259 --> 00:06:21,337
+None of this has been proven in court yet.
+
+126
+00:06:21,337 --> 00:06:22,227
+These are charges.
+
+127
+00:06:22,227 --> 00:06:24,157
+Every one of them is presumed innocent.
+
+128
+00:06:26,657 --> 00:06:29,878
+So why is a trick from a 2010 conference still working?
+
+129
+00:06:30,238 --> 00:06:32,574
+Because the weakness isn't a bug in one machine.
+
+130
+00:06:32,574 --> 00:06:34,374
+It's in how these machines are built.
+
+131
+00:06:34,734 --> 00:06:37,995
+Back in 2018, the Secret Service's advice was blunt.
+
+132
+00:06:37,995 --> 00:06:41,695
+Machines still running Windows XP were the easiest targets.
+
+133
+00:06:41,695 --> 00:06:42,448
+Update them.
+
+134
+00:06:42,808 --> 00:06:46,799
+The FBI's advice to banks reads almost like a list of what's been left open.
+
+135
+00:06:47,159 --> 00:06:49,208
+Locks you can't simply buy online.
+
+136
+00:06:49,208 --> 00:06:52,583
+An alarm when the service door opens and nobody was due.
+
+137
+00:06:52,943 --> 00:06:54,821
+Sensors for vibration and heat.
+
+138
+00:06:54,821 --> 00:06:56,760
+Cameras that keep their footage.
+
+139
+00:06:57,120 --> 00:06:58,759
+Encrypt the computer inside.
+
+140
+00:06:58,759 --> 00:07:03,267
+Check, every time it starts, that it's still the computer the bank installed.
+
+141
+00:07:03,627 --> 00:07:06,908
+And if anything looks wrong, shut the machine down before it pays out.
+
+142
+00:07:07,268 --> 00:07:10,812
+Train the people who service the machines to notice when something is off.
+
+143
+00:07:10,812 --> 00:07:12,823
+And tell the other banks what you've seen.
+
+144
+00:07:13,183 --> 00:07:14,836
+None of that is new technology.
+
+145
+00:07:14,836 --> 00:07:17,396
+It's the same idea Barnaby Jack showed on stage.
+
+146
+00:07:17,396 --> 00:07:19,476
+Don't trust whatever is talking to you.
+
+147
+00:07:19,836 --> 00:07:22,987
+If you ever see someone with the front of a cash machine open,
+
+148
+00:07:22,987 --> 00:07:25,325
+and no bank van in sight, that's worth a call.
+
+149
+00:07:28,425 --> 00:07:30,440
+So, as of the end of December.
+
+150
+00:07:30,440 --> 00:07:33,530
+1,900 attacks in the United States since 2020.
+
+151
+00:07:33,890 --> 00:07:36,678
+More than $20 million in a single year.
+
+152
+00:07:36,678 --> 00:07:39,251
+93 people charged in one case alone.
+
+153
+00:07:39,611 --> 00:07:42,702
+No customer accounts emptied. Just the machines.
+
+154
+00:07:43,062 --> 00:07:45,332
+And in Glendale, the men from the video?
+
+155
+00:07:45,332 --> 00:07:48,738
+In the reports we found, nobody has been charged for it yet.
+
+156
+00:07:49,098 --> 00:07:51,733
+Somewhere, there's a selfie with a fan of banknotes.
+
+157
+00:07:51,733 --> 00:07:54,469
+Taken in front of a camera that recorded every second.
+
+158
+00:07:54,829 --> 00:07:55,962
+This is Siphon Files.
+
+159
+00:07:55,962 --> 00:07:58,982
+Every claim in this video is sourced in the description.
+

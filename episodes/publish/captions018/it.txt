@@ -1,0 +1,159 @@
+Marzo di quest'anno. Una banca a Glendale, nel Wisconsin.
+Due uomini si fermano davanti al suo bancomat.
+Nessuno dei due inserisce una carta.
+Nessuno dei due digita un PIN.
+Uno dei due apre il frontale della macchina con una chiave.
+Lo schermo diventa nero.
+Poi si riavvia, come se niente fosse.
+Se ne vanno.
+Circa un'ora dopo, tornano.
+E la macchina comincia a dargli soldi.
+Mazzetta dopo mazzetta.
+Uno dei due apre le banconote a ventaglio e si fa un selfie.
+Due uomini, una chiave e circa un'ora.
+Circa $110,000. Nessun conto è stato toccato.
+Nessuna carta è stata rubata.
+L'FBI ha un nome per questo.
+Lo chiama un nuovo modo di rapinare una banca.
+E l'anno scorso è successo più di 700 volte.
+Per capire come funziona,
+bisogna dimenticare com'è un bancomat visto da fuori.
+Dentro, in realtà, sono tre cose.
+Una cassaforte piena di banconote.
+Un meccanismo che le conta.
+E un normale computer.
+Molti funzionano con Windows.
+Lo stesso tipo di sistema che potrebbe esserci sulla tua scrivania.
+Quando inserisci la carta,
+quel computer fa alla tua banca una sola domanda: questa persona può avere i soldi?
+Se la banca dice sì, il computer dice al meccanismo quante banconote contare.
+Gli ingegneri chiamano quello strato di comandi XFS.
+È uno standard condiviso,
+quindi macchine di produttori diversi capiscono gli stessi comandi.
+La cassaforte è fatta per resistere a un piede di porco.
+Il punto debole è la conversazione tra il computer e i soldi.
+Perché il meccanismo non controlla chi sta chiedendo.
+Conta e basta.
+Quindi, se qualcun altro dà gli ordini, alla banca non viene mai chiesto niente.
+Niente carta. Niente conto.
+Nessuna transazione che qualcuno possa contestare.
+Solo una macchina che fa quello che le è stato detto.
+L'idea non è nuova. Nell'estate del 2010,
+un ricercatore di sicurezza di nome Barnaby Jack salì su un palco a Las Vegas.
+Era il Black Hat, una delle più grandi conferenze di hacking al mondo.
+Accanto a lui, due normali bancomat.
+Aveva provato a tenere lo stesso intervento un anno prima.
+Era stato cancellato all'ultimo momento, dopo le obiezioni di un produttore di bancomat.
+Non toccò la cassaforte. Non forzò nessuna serratura.
+Una delle macchine la raggiunse da tutt'altra parte, attraverso una rete.
+Lo schermo si accese con una sola parola. Jackpot.
+Partì una musichetta.
+E le macchine cominciarono a sputare soldi, davanti a tutta la sala.
+Non stava rubando. Stava avvertendo il settore.
+I due produttori delle macchine che usò avevano già corretto i difetti che mostrava.
+Il suo messaggio era semplice: queste macchine si fidano di qualunque cosa parli con loro.
+Barnaby Jack morì nel 2013.
+A quel punto, l'avvertimento era già uscito dalla sala conferenze.
+Quello stesso anno, il 2013,
+ricercatori di sicurezza trovarono qualcosa di nuovo su bancomat in Mexico.
+Un programma malevolo.
+Lo chiamarono Ploutus, dal dio greco della ricchezza.
+Una volta su una macchina, il meccanismo dei soldi obbediva a lui invece che alla banca.
+Una versione successiva poteva ricevere l'ordine di pagare con un SMS, mandato da un telefono.
+Per quasi cinque anni dopo,
+non ci fu un solo caso confermato negli Stati Uniti.
+Poi, nel gennaio 2018,
+il Secret Service mandò un discreto avvertimento alle banche americane.
+Gli attacchi avevano passato il confine.
+Per la prima volta, bancomat negli Stati Uniti erano stati svuotati in questo modo.
+Secondo l'avvertimento, le squadre si travestivano da tecnici dei bancomat.
+Nessuno guarda due volte un uomo che ripara un bancomat.
+Per chi passava, lo schermo diceva solo che la macchina era fuori servizio.
+E negli attacchi precedenti, diceva l'allerta,
+le banconote uscivano al ritmo di 40 ogni 23 secondi.
+I soldi finivano in una grossa borsa.
+Poi i tecnici tornavano a riprendersi l'attrezzatura.
+In quei primi casi americani,
+secondo il Secret Service, furono presi più di $1 million.
+Il metodo aveva bisogno di una cosa che la dimostrazione sul palco non richiedeva.
+Qualcuno doveva stare davanti alla macchina.
+Che è esattamente quello che mostra la telecamera di Glendale.
+Non un hacker in una stanza buia dall'altra parte del mondo.
+Due uomini in un parcheggio, con una chiave.
+A febbraio di quest'anno, l'FBI ha mandato un'allerta alle banche di tutto il paese.
+Dal 2020 erano stati segnalati negli Stati Uniti 1,900 attacchi di jackpotting.
+Più di 700 nel solo 2025.
+Quel solo anno è costato alle banche più di $20 million.
+Nei casi portati in tribunale dal 2021,
+il Dipartimento di Giustizia stima le perdite in circa $40 million.
+Con le parole dell'FBI, i soldi possono uscire in pochi minuti.
+E spesso nessuno se ne accorge finché non sono spariti.
+Una settimana dopo Glendale, a Greenfield, un'altra cittadina vicino a Milwaukee,
+circa $230,000 sono usciti dalla macchina di un'altra banca.
+Nessuno ha detto se i due casi siano collegati.
+In Texas, in una sola contea, più di $236,000 sono spariti allo stesso modo.
+La notte di Capodanno del 2025, secondo l'accusa,
+è stata colpita anche una macchina a Norwich, nel Connecticut.
+Ed ecco la parte che la gente capisce male.
+Se hai usato una di quelle macchine, i tuoi soldi non sono mai stati in pericolo.
+Il jackpotting non prende soldi dai conti.
+Li prende dalla macchina.
+Paga la banca, o la piccola attività che possiede la macchina.
+Ed è anche per questo che la maggior parte delle persone non ne ha mai sentito parlare.
+Allora, chi c'è dietro?
+In un tribunale del Nebraska,
+i procuratori federali stanno costruendo il caso più grande di questo tipo.
+A febbraio, 93 persone erano state incriminate.
+È cominciato con 54 a dicembre 2025.
+Poi altre 31 a gennaio. Poi altre sei.
+Il Dipartimento di Giustizia collega il caso a una banda venezuelana che il governo degli Stati Uniti ha designato organizzazione terroristica.
+Secondo i capi d'accusa,
+le squadre viaggiavano in gruppo, con più veicoli.
+Prima osservavano una banca o una cooperativa di credito.
+Dove si trovava la macchina.
+Che tipo di allarme aveva.
+Poi, sostiene l'accusa, aprivano la macchina e ci installavano il programma malevolo.
+Le perdite delle banche in quel caso, finora: più di $6 million.
+E almeno $1.7 million in più che hanno cercato di prendere senza riuscirci.
+Ogni tentativo, secondo il Dipartimento di Giustizia,
+è costato alla banca più di $100,000.
+Le accuse includono frode bancaria, furto con scasso in banca e danneggiamento di computer.
+Le pene massime vanno da 20 anni a 335.
+Non c'è solo il Nebraska.
+All'inizio di quest'anno, due uomini sono stati arrestati ad Augusta,
+nel Maine, dopo quello che l'accusa chiama un tentato jackpotting.
+Niente di tutto questo è stato ancora provato in tribunale.
+Sono accuse.
+Ognuno di loro è presunto innocente.
+Allora perché un trucco di una conferenza del 2010 funziona ancora?
+Perché il punto debole non è un difetto di una sola macchina.
+Sta nel modo in cui queste macchine sono costruite.
+Già nel 2018, il consiglio del Secret Service era netto.
+Le macchine che usavano ancora Windows XP erano i bersagli più facili.
+Aggiornatele.
+Il consiglio dell'FBI alle banche sembra quasi un elenco di ciò che è rimasto aperto.
+Serrature che non si possono comprare semplicemente online.
+Un allarme quando la porta di servizio si apre e non era previsto nessuno.
+Sensori di vibrazione e di calore.
+Telecamere che conservano le registrazioni.
+Cifrare il computer all'interno.
+Controllare, a ogni avvio, che sia ancora il computer installato dalla banca.
+E se qualcosa non va, spegnere la macchina prima che paghi.
+Formare chi fa manutenzione alle macchine perché noti quando qualcosa non torna.
+E dire alle altre banche cosa si è visto.
+Niente di tutto questo è tecnologia nuova.
+È la stessa idea che Barnaby Jack mostrò sul palco.
+Non fidarti di qualunque cosa ti parli.
+Se mai vedi qualcuno con il frontale di un bancomat aperto,
+e nessun furgone della banca in vista, vale la pena chiamare.
+Quindi, a fine dicembre.
+1,900 attacchi negli Stati Uniti dal 2020.
+Più di $20 million in un solo anno.
+93 persone incriminate in un solo caso.
+Nessun conto di un cliente svuotato. Solo le macchine.
+E a Glendale, gli uomini del video?
+Negli articoli che abbiamo trovato, nessuno è stato ancora incriminato per questo.
+Da qualche parte c'è un selfie con un ventaglio di banconote.
+Scattato davanti a una telecamera che ha registrato ogni secondo.
+Questo è Siphon Files.
+Ogni affermazione di questo video ha la sua fonte nella descrizione.

@@ -1,0 +1,159 @@
+Março, este ano. Um banco em Glendale, Wisconsin.
+Dois homens param junto ao caixa eletrônico dele.
+Nenhum dos dois coloca um cartão.
+Nenhum dos dois digita uma senha.
+Um deles abre a frente da máquina com uma chave.
+A tela fica preta.
+Depois liga de novo, como se nada tivesse acontecido.
+Eles vão embora.
+Cerca de uma hora depois, voltam.
+E a máquina começa a entregar dinheiro a eles.
+Maço atrás de maço.
+Um deles abre as notas em leque e tira uma selfie.
+Dois homens, uma chave e cerca de uma hora.
+Cerca de $110,000. Nenhuma conta foi tocada.
+Nenhum cartão foi roubado.
+O FBI tem um nome para isso.
+Chama de um novo jeito de roubar um banco.
+E no ano passado, aconteceu mais de 700 vezes.
+Para entender como isso funciona,
+é preciso esquecer como um caixa eletrônico parece por fora.
+Por dentro, são na verdade três coisas.
+Um cofre cheio de notas.
+Um mecanismo que as conta.
+E um computador comum.
+Muitos deles rodam Windows.
+O mesmo tipo de sistema que pode estar na sua mesa.
+Quando você coloca o cartão,
+esse computador faz uma única pergunta ao seu banco: essa pessoa pode levar o dinheiro?
+Se o banco diz sim, o computador diz ao mecanismo quantas notas contar.
+Os engenheiros chamam essa camada de comandos de XFS.
+É um padrão compartilhado,
+então máquinas de fabricantes diferentes entendem os mesmos comandos.
+O cofre é feito para aguentar um pé de cabra.
+O ponto fraco é a conversa entre o computador e o dinheiro.
+Porque o mecanismo não verifica quem está pedindo.
+Ele só conta.
+Então, se outra pessoa está dando as ordens, o banco nunca é consultado.
+Sem cartão. Sem conta.
+Sem nenhuma transação para alguém contestar.
+Só uma máquina fazendo o que mandaram.
+A ideia não é nova. No verão de 2010,
+um pesquisador de segurança chamado Barnaby Jack subiu a um palco em Las Vegas.
+Era a Black Hat, uma das maiores conferências de hacking do mundo.
+Ao lado dele, dois caixas eletrônicos comuns.
+Ele tinha tentado dar a mesma palestra um ano antes.
+Foi cancelada na última hora, depois que um fabricante de caixas eletrônicos protestou.
+Ele não tocou no cofre. Não arrombou nenhuma fechadura.
+Uma das máquinas ele acessou de outro lugar, por uma rede.
+A tela acendeu com uma única palavra. Jackpot.
+Uma musiquinha começou a tocar.
+E as máquinas começaram a cuspir dinheiro, na frente da sala inteira.
+Ele não estava roubando. Estava alertando o setor.
+Os dois fabricantes cujas máquinas ele usou já tinham corrigido as falhas que ele mostrou.
+A mensagem dele era simples: essas máquinas confiam em qualquer coisa que fale com elas.
+Barnaby Jack morreu em 2013.
+Àquela altura, o alerta já tinha saído do auditório.
+Naquele mesmo ano, 2013,
+pesquisadores de segurança encontraram algo novo em caixas eletrônicos no Mexico.
+Um programa malicioso.
+Deram o nome de Ploutus, por causa do deus grego da riqueza.
+Uma vez numa máquina, o mecanismo do dinheiro obedecia a ele e não ao banco.
+Uma versão posterior podia receber a ordem de pagar por uma mensagem de texto, enviada de um celular.
+Por quase cinco anos depois disso,
+não houve nenhum caso confirmado nos Estados Unidos.
+Então, em janeiro de 2018,
+o Secret Service mandou um alerta discreto aos bancos americanos.
+Os ataques tinham cruzado a fronteira.
+Pela primeira vez, caixas eletrônicos nos Estados Unidos tinham sido esvaziados desse jeito.
+Segundo o alerta, as equipes se vestiam de técnicos de caixa eletrônico.
+Ninguém olha duas vezes para um homem consertando um caixa eletrônico.
+Para quem passava, a tela só dizia que a máquina estava fora de serviço.
+E em ataques anteriores, dizia o alerta,
+as notas saíam no ritmo de 40 a cada 23 segundos.
+O dinheiro ia para uma bolsa grande.
+Depois os técnicos voltavam para buscar o equipamento.
+Naqueles primeiros casos americanos,
+segundo o Secret Service, mais de $1 million foi levado.
+O método precisava de uma coisa que a demonstração no palco não precisava.
+Alguém tinha que estar junto à máquina.
+Que é exatamente o que a câmera de Glendale mostra.
+Não um hacker num quarto escuro do outro lado do mundo.
+Dois homens num estacionamento, com uma chave.
+Em fevereiro deste ano, o FBI mandou um alerta para bancos de todo o país.
+Desde 2020, 1,900 ataques de jackpotting tinham sido registrados nos Estados Unidos.
+Mais de 700 deles aconteceram só em 2025.
+Só aquele ano custou aos bancos mais de $20 million.
+Nos casos que levou à Justiça desde 2021,
+o Departamento de Justiça calcula as perdas em cerca de $40 million.
+Nas palavras do FBI, o dinheiro pode sair em minutos.
+E muitas vezes ninguém percebe até ele sumir.
+Uma semana depois de Glendale, em Greenfield, outra cidade perto de Milwaukee,
+cerca de $230,000 saíram da máquina de outro banco.
+Ninguém disse se os dois casos estão ligados.
+No Texas, num único condado, mais de $236,000 foram pelo mesmo caminho.
+Na véspera de Ano-Novo de 2025, segundo a promotoria,
+uma máquina em Norwich, Connecticut, também foi atingida.
+E aqui está a parte que as pessoas entendem errado.
+Se você usou uma dessas máquinas, seu dinheiro nunca esteve em perigo.
+O jackpotting não tira dinheiro das contas.
+Tira da máquina.
+Quem paga é o banco, ou o pequeno negócio dono da máquina.
+E é também por isso que a maioria das pessoas nunca ouviu falar disso.
+Então, quem está fazendo isso?
+Num tribunal em Nebraska,
+promotores federais vêm montando o maior caso do tipo.
+Até fevereiro, 93 pessoas tinham sido acusadas.
+Começou com 54 em dezembro de 2025.
+Depois mais 31 em janeiro. Depois mais seis.
+O Departamento de Justiça liga o caso a uma gangue venezuelana que o governo dos Estados Unidos classificou como organização terrorista.
+Segundo as denúncias,
+as equipes viajavam em grupos, com vários veículos.
+Primeiro olhavam um banco ou uma cooperativa de crédito.
+Onde ficava a máquina.
+Que tipo de alarme ela tinha.
+Depois, alega a promotoria, abriam a máquina e instalavam o programa malicioso nela.
+As perdas dos bancos nesse caso, até agora: mais de $6 million.
+E pelo menos mais $1.7 million que tentaram levar e não conseguiram.
+Cada tentativa, segundo o Departamento de Justiça,
+custou ao banco mais de $100,000.
+As acusações incluem fraude bancária, arrombamento de banco e danos a computadores.
+As penas máximas vão de 20 anos a 335.
+Não é só Nebraska.
+No começo deste ano, dois homens foram presos em Augusta,
+Maine, depois do que a promotoria chama de tentativa de jackpotting.
+Nada disso foi provado na Justiça ainda.
+São acusações.
+Cada um deles é presumido inocente.
+Então por que um truque de uma conferência de 2010 ainda funciona?
+Porque a fraqueza não é um defeito de uma máquina só.
+Está no jeito como essas máquinas são feitas.
+Já em 2018, o conselho do Secret Service foi direto.
+Máquinas que ainda rodavam Windows XP eram os alvos mais fáceis.
+Atualizem.
+O conselho do FBI aos bancos parece quase uma lista do que ficou aberto.
+Fechaduras que não dá para simplesmente comprar na internet.
+Um alarme quando a porta de serviço abre e ninguém era esperado.
+Sensores de vibração e de calor.
+Câmeras que guardam as gravações.
+Criptografar o computador de dentro.
+Verificar, a cada vez que liga, que ainda é o computador que o banco instalou.
+E se algo parecer errado, desligar a máquina antes que ela pague.
+Treinar quem faz a manutenção das máquinas para notar quando algo está estranho.
+E contar aos outros bancos o que viram.
+Nada disso é tecnologia nova.
+É a mesma ideia que Barnaby Jack mostrou no palco.
+Não confie em qualquer coisa que fale com você.
+Se um dia você vir alguém com a frente de um caixa eletrônico aberta,
+e nenhuma van do banco por perto, vale a pena ligar.
+Então, no fim de dezembro.
+1,900 ataques nos Estados Unidos desde 2020.
+Mais de $20 million num único ano.
+93 pessoas acusadas só num caso.
+Nenhuma conta de cliente esvaziada. Só as máquinas.
+E em Glendale, os homens do vídeo?
+Nas reportagens que encontramos, ninguém foi acusado por isso ainda.
+Em algum lugar, existe uma selfie com um leque de notas.
+Tirada na frente de uma câmera que gravou cada segundo.
+Este é o Siphon Files.
+Cada afirmação deste vídeo tem a fonte na descrição.

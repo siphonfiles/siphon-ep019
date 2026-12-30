@@ -1,0 +1,635 @@
+1
+00:00:00,600 --> 00:00:03,615
+Bu yılın mart ayı. Glendale, Wisconsin'de bir banka.
+
+2
+00:00:03,615 --> 00:00:05,876
+İki adam bankanın ATM'sinin önünde duruyor.
+
+3
+00:00:06,236 --> 00:00:08,001
+İkisi de kart takmıyor.
+
+4
+00:00:08,001 --> 00:00:09,595
+İkisi de şifre girmiyor.
+
+5
+00:00:09,955 --> 00:00:12,790
+Biri makinenin ön kapağını bir anahtarla açıyor.
+
+6
+00:00:12,790 --> 00:00:13,945
+Ekran kararıyor.
+
+7
+00:00:13,945 --> 00:00:16,308
+Sonra hiçbir şey olmamış gibi yeniden açılıyor.
+
+8
+00:00:16,668 --> 00:00:17,600
+Uzaklaşıyorlar.
+
+9
+00:00:17,600 --> 00:00:19,696
+Yaklaşık bir saat sonra geri dönüyorlar.
+
+10
+00:00:20,056 --> 00:00:22,461
+Ve makine onlara para vermeye başlıyor.
+
+11
+00:00:22,461 --> 00:00:23,491
+Deste deste.
+
+12
+00:00:23,491 --> 00:00:26,354
+Biri banknotları yelpaze gibi açıp selfie çekiyor.
+
+13
+00:00:26,714 --> 00:00:29,176
+İki adam, bir anahtar ve yaklaşık bir saat.
+
+14
+00:00:29,536 --> 00:00:33,226
+Yaklaşık $110,000. Hiçbir hesaba dokunulmadı.
+
+15
+00:00:33,226 --> 00:00:35,188
+Hiçbir kart çalınmadı.
+
+16
+00:00:35,548 --> 00:00:37,193
+FBI'ın bunun için bir adı var.
+
+17
+00:00:37,193 --> 00:00:39,307
+Bunu bir bankayı soymanın yeni yolu olarak tanımlıyor.
+
+18
+00:00:39,307 --> 00:00:42,068
+Ve geçen yıl bu 700'den fazla kez yaşandı.
+
+19
+00:00:47,318 --> 00:00:48,788
+Nasıl işlediğini anlamak için,
+
+20
+00:00:48,788 --> 00:00:52,185
+bir ATM'nin dışarıdan nasıl göründüğünü unutmak gerekiyor.
+
+21
+00:00:52,545 --> 00:00:54,500
+İçeride aslında üç şey var.
+
+22
+00:00:54,500 --> 00:00:55,744
+Banknotlarla dolu bir kasa.
+
+23
+00:00:55,744 --> 00:00:57,699
+Onları sayan bir mekanizma.
+
+24
+00:00:57,699 --> 00:00:59,180
+Ve sıradan bir bilgisayar.
+
+25
+00:00:59,540 --> 00:01:00,847
+Birçoğu Windows ile çalışıyor.
+
+26
+00:01:00,847 --> 00:01:03,513
+Belki masanızda duran sistemin aynısı.
+
+27
+00:01:03,873 --> 00:01:05,197
+Kartınızı taktığınızda,
+
+28
+00:01:05,197 --> 00:01:09,473
+o bilgisayar bankanıza tek bir soru sorar: bu kişi parayı alabilir mi?
+
+29
+00:01:09,833 --> 00:01:13,972
+Banka evet derse, bilgisayar mekanizmaya kaç banknot sayacağını söyler.
+
+30
+00:01:14,332 --> 00:01:16,745
+Mühendisler bu komut katmanına XFS diyor.
+
+31
+00:01:16,745 --> 00:01:18,132
+Ortak bir standart,
+
+32
+00:01:18,132 --> 00:01:21,932
+bu yüzden farklı üreticilerin makineleri aynı komutları anlıyor.
+
+33
+00:01:22,292 --> 00:01:24,094
+Kasa bir levyeye dayanacak şekilde yapılmış.
+
+34
+00:01:24,094 --> 00:01:27,549
+Zayıf nokta, bilgisayar ile para arasındaki konuşma.
+
+35
+00:01:27,909 --> 00:01:30,547
+Çünkü mekanizma kimin istediğini kontrol etmiyor.
+
+36
+00:01:30,547 --> 00:01:31,355
+Sadece sayıyor.
+
+37
+00:01:31,715 --> 00:01:35,850
+Yani emirleri başka biri verirse, bankaya hiç sorulmuyor.
+
+38
+00:01:36,210 --> 00:01:37,408
+Kart yok. Hesap yok.
+
+39
+00:01:37,408 --> 00:01:39,625
+Kimsenin itiraz edebileceği bir işlem yok.
+
+40
+00:01:39,625 --> 00:01:41,901
+Sadece kendisine söyleneni yapan bir makine.
+
+41
+00:01:44,401 --> 00:01:46,926
+Fikir yeni değil. 2010 yazında,
+
+42
+00:01:46,926 --> 00:01:51,376
+Barnaby Jack adında bir güvenlik araştırmacısı Las Vegas'ta bir sahneye çıktı.
+
+43
+00:01:51,736 --> 00:01:55,781
+Black Hat'ti, dünyanın en büyük hacker konferanslarından biri.
+
+44
+00:01:55,781 --> 00:01:58,034
+Yanında iki sıradan ATM.
+
+45
+00:01:58,394 --> 00:02:01,231
+Aynı sunumu bir yıl önce de yapmaya çalışmıştı.
+
+46
+00:02:01,231 --> 00:02:04,748
+Bir ATM üreticisinin itirazı üzerine son anda iptal edilmişti.
+
+47
+00:02:05,108 --> 00:02:07,736
+Kasaya dokunmadı. Hiçbir kilidi kırmadı.
+
+48
+00:02:08,096 --> 00:02:11,890
+Makinelerden birine bambaşka bir yerden, bir ağ üzerinden ulaştı.
+
+49
+00:02:12,250 --> 00:02:15,090
+Ekranda tek bir kelime belirdi. Jackpot.
+
+50
+00:02:15,090 --> 00:02:16,942
+Küçük bir melodi çalmaya başladı.
+
+51
+00:02:17,302 --> 00:02:20,822
+Ve makineler tüm salonun önünde para kusmaya başladı.
+
+52
+00:02:21,182 --> 00:02:23,768
+Hırsızlık yapmıyordu. Sektörü uyarıyordu.
+
+53
+00:02:24,128 --> 00:02:27,772
+Makinelerini kullandığı iki üretici, gösterdiği açıkları zaten kapatmıştı.
+
+54
+00:02:28,132 --> 00:02:31,980
+Mesajı basitti: bu makineler kendileriyle konuşan her şeye güveniyor.
+
+55
+00:02:32,340 --> 00:02:33,937
+Barnaby Jack 2013'te öldü.
+
+56
+00:02:33,937 --> 00:02:37,499
+O zamana kadar uyarı konferans salonundan çoktan çıkmıştı.
+
+57
+00:02:39,999 --> 00:02:41,379
+Aynı yıl, 2013'te,
+
+58
+00:02:41,379 --> 00:02:45,849
+güvenlik araştırmacıları Mexico'daki ATM'lerde yeni bir şey buldu.
+
+59
+00:02:46,209 --> 00:02:47,212
+Bir zararlı yazılım.
+
+60
+00:02:47,212 --> 00:02:50,064
+Adını zenginliğin Yunan tanrısından alarak Ploutus koydular.
+
+61
+00:02:50,424 --> 00:02:54,501
+Bir makineye yerleştiğinde, para mekanizması bankaya değil ona itaat ediyordu.
+
+62
+00:02:54,861 --> 00:02:58,998
+Sonraki bir sürüm, bir telefondan gönderilen SMS ile ödeme yapmaya zorlanabiliyordu.
+
+63
+00:02:59,358 --> 00:03:01,149
+Bundan sonra neredeyse beş yıl boyunca,
+
+64
+00:03:01,149 --> 00:03:04,296
+Amerika Birleşik Devletleri'nde tek bir doğrulanmış vaka olmadı.
+
+65
+00:03:04,656 --> 00:03:06,058
+Sonra, Ocak 2018'de,
+
+66
+00:03:06,058 --> 00:03:09,944
+Secret Service Amerikan bankalarına sessiz bir uyarı gönderdi.
+
+67
+00:03:10,304 --> 00:03:11,938
+Saldırılar sınırı geçmişti.
+
+68
+00:03:11,938 --> 00:03:15,720
+İlk kez Amerika Birleşik Devletleri'nde ATM'ler bu şekilde boşaltılmıştı.
+
+69
+00:03:16,080 --> 00:03:19,494
+Uyarıya göre ekipler ATM teknisyeni kılığına giriyordu.
+
+70
+00:03:19,494 --> 00:03:22,204
+Kimse bir ATM tamir eden adama ikinci kez bakmaz.
+
+71
+00:03:22,564 --> 00:03:26,665
+Yoldan geçenler için ekran sadece makinenin hizmet dışı olduğunu gösteriyordu.
+
+72
+00:03:27,025 --> 00:03:29,736
+Ve daha önceki saldırılarda, dedi uyarı,
+
+73
+00:03:29,736 --> 00:03:32,656
+banknotlar her 23 saniyede 40 adet hızla çıkıyordu.
+
+74
+00:03:33,016 --> 00:03:34,509
+Para büyük bir çantaya giriyordu.
+
+75
+00:03:34,509 --> 00:03:37,301
+Sonra teknisyenler ekipmanlarını almak için geri dönüyordu.
+
+76
+00:03:37,661 --> 00:03:39,417
+O ilk Amerikan vakalarında,
+
+77
+00:03:39,417 --> 00:03:42,696
+Secret Service'e göre, $1 million'dan fazlası alındı.
+
+78
+00:03:43,056 --> 00:03:45,659
+Yöntemin, sahnedeki gösterinin ihtiyaç duymadığı bir şeye ihtiyacı vardı.
+
+79
+00:03:45,659 --> 00:03:47,586
+Birinin makinenin başında durması gerekiyordu.
+
+80
+00:03:47,946 --> 00:03:50,583
+Glendale'deki kamera tam olarak bunu gösteriyor.
+
+81
+00:03:50,943 --> 00:03:54,257
+Dünyanın öbür ucunda karanlık bir odada bir hacker değil.
+
+82
+00:03:54,257 --> 00:03:56,166
+Bir otoparkta, ellerinde bir anahtarla iki adam.
+
+83
+00:03:58,666 --> 00:04:03,101
+Bu yılın şubat ayında FBI ülke genelindeki bankalara bir uyarı gönderdi.
+
+84
+00:04:03,461 --> 00:04:08,765
+2020'den bu yana Amerika Birleşik Devletleri'nde 1,900 jackpotting saldırısı bildirilmişti.
+
+85
+00:04:09,125 --> 00:04:12,475
+Bunların 700'den fazlası yalnızca 2025'te yaşandı.
+
+86
+00:04:12,835 --> 00:04:15,768
+O tek yıl bankalara $20 million'dan fazlasına mal oldu.
+
+87
+00:04:16,128 --> 00:04:18,830
+2021'den beri açtığı davalarda,
+
+88
+00:04:18,830 --> 00:04:22,726
+Adalet Bakanlığı kayıpları yaklaşık $40 million olarak hesaplıyor.
+
+89
+00:04:23,086 --> 00:04:26,490
+FBI'ın ifadesiyle, para dakikalar içinde çıkabiliyor.
+
+90
+00:04:26,490 --> 00:04:29,188
+Ve çoğu zaman kimse fark etmiyor, ta ki para gidene kadar.
+
+91
+00:04:29,548 --> 00:04:33,906
+Glendale'den bir hafta sonra, Milwaukee yakınlarındaki başka bir kasaba olan Greenfield'da,
+
+92
+00:04:33,906 --> 00:04:37,208
+başka bir bankanın makinesinden yaklaşık $230,000 çıktı.
+
+93
+00:04:37,568 --> 00:04:39,897
+İkisinin bağlantılı olup olmadığını kimse söylemedi.
+
+94
+00:04:40,257 --> 00:04:45,153
+Texas'ta tek bir ilçede, $236,000'dan fazlası aynı şekilde gitti.
+
+95
+00:04:45,513 --> 00:04:48,248
+2025 yılbaşı gecesi, savcılara göre,
+
+96
+00:04:48,248 --> 00:04:51,393
+Norwich, Connecticut'taki bir makine de hedef alındı.
+
+97
+00:04:51,753 --> 00:04:53,643
+Ve işte insanların yanlış anladığı kısım.
+
+98
+00:04:53,643 --> 00:04:57,013
+O makinelerden birini kullandıysanız, paranız hiçbir zaman tehlikede değildi.
+
+99
+00:04:57,373 --> 00:04:59,671
+Jackpotting hesaplardan para almaz.
+
+100
+00:04:59,671 --> 00:05:01,153
+Makineden alır.
+
+101
+00:05:01,153 --> 00:05:04,217
+Bedeli banka ya da makinenin sahibi olan küçük işletme öder.
+
+102
+00:05:04,577 --> 00:05:06,935
+Ve çoğu insanın bunu hiç duymamasının nedeni de bu.
+
+103
+00:05:09,435 --> 00:05:10,620
+Peki bunu kim yapıyor?
+
+104
+00:05:10,980 --> 00:05:12,447
+Nebraska'daki bir mahkemede,
+
+105
+00:05:12,447 --> 00:05:16,011
+federal savcılar türünün en büyük davasını kuruyor.
+
+106
+00:05:16,371 --> 00:05:19,343
+Şubat itibarıyla 93 kişi suçlanmıştı.
+
+107
+00:05:19,703 --> 00:05:22,814
+Aralık 2025'te 54 kişiyle başladı.
+
+108
+00:05:22,814 --> 00:05:26,184
+Sonra ocakta 31 kişi daha. Sonra altı kişi daha.
+
+109
+00:05:26,544 --> 00:05:33,218
+Adalet Bakanlığı davayı, ABD hükümetinin terör örgütü olarak tanımladığı bir Venezuela çetesiyle ilişkilendiriyor.
+
+110
+00:05:33,578 --> 00:05:35,043
+İddianamelere göre,
+
+111
+00:05:35,043 --> 00:05:37,721
+ekipler birkaç araçla, gruplar halinde hareket ediyordu.
+
+112
+00:05:38,081 --> 00:05:40,574
+Önce bir bankaya ya da kredi birliğine bakıyorlardı.
+
+113
+00:05:40,574 --> 00:05:41,874
+Makinenin nerede durduğuna.
+
+114
+00:05:41,874 --> 00:05:43,283
+Ne tür bir alarmı olduğuna.
+
+115
+00:05:43,643 --> 00:05:47,661
+Sonra, savcıların iddiasına göre, makineyi açıp zararlı yazılımı yüklüyorlardı.
+
+116
+00:05:48,021 --> 00:05:52,175
+O davadaki bankaların kayıpları şimdiye kadar: $6 million'dan fazla.
+
+117
+00:05:52,535 --> 00:05:56,479
+Ve almaya çalışıp alamadıkları en az $1.7 million daha.
+
+118
+00:05:56,839 --> 00:05:59,750
+Adalet Bakanlığı'na göre her girişim,
+
+119
+00:05:59,750 --> 00:06:01,672
+bankaya $100,000'dan fazlasına mal oldu.
+
+120
+00:06:02,032 --> 00:06:06,412
+Suçlamalar arasında banka dolandırıcılığı, banka hırsızlığı ve bilgisayarlara zarar verme var.
+
+121
+00:06:06,772 --> 00:06:11,030
+Azami cezalar 20 yıldan 335'e kadar uzanıyor.
+
+122
+00:06:11,390 --> 00:06:12,669
+Mesele sadece Nebraska değil.
+
+123
+00:06:12,669 --> 00:06:15,562
+Bu yılın başında iki adam Augusta,
+
+124
+00:06:15,562 --> 00:06:18,899
+Maine'de, savcıların jackpotting girişimi dediği olayın ardından tutuklandı.
+
+125
+00:06:19,259 --> 00:06:21,337
+Bunların hiçbiri henüz mahkemede kanıtlanmadı.
+
+126
+00:06:21,337 --> 00:06:22,227
+Bunlar suçlamalar.
+
+127
+00:06:22,227 --> 00:06:24,157
+Her biri masum kabul ediliyor.
+
+128
+00:06:26,657 --> 00:06:29,878
+Peki 2010'daki bir konferansın numarası neden hâlâ işe yarıyor?
+
+129
+00:06:30,238 --> 00:06:32,574
+Çünkü zayıflık tek bir makinedeki bir hata değil.
+
+130
+00:06:32,574 --> 00:06:34,374
+Bu makinelerin nasıl yapıldığında yatıyor.
+
+131
+00:06:34,734 --> 00:06:37,995
+Daha 2018'de Secret Service'in tavsiyesi açıktı.
+
+132
+00:06:37,995 --> 00:06:41,695
+Hâlâ Windows XP çalıştıran makineler en kolay hedeflerdi.
+
+133
+00:06:41,695 --> 00:06:42,448
+Güncelleyin.
+
+134
+00:06:42,808 --> 00:06:46,799
+FBI'ın bankalara tavsiyesi neredeyse açık bırakılanların listesi gibi okunuyor.
+
+135
+00:06:47,159 --> 00:06:49,208
+İnternetten öylece satın alınamayan kilitler.
+
+136
+00:06:49,208 --> 00:06:52,583
+Servis kapısı açıldığında ve kimse beklenmiyorken çalan bir alarm.
+
+137
+00:06:52,943 --> 00:06:54,821
+Titreşim ve ısı sensörleri.
+
+138
+00:06:54,821 --> 00:06:56,760
+Kayıtlarını saklayan kameralar.
+
+139
+00:06:57,120 --> 00:06:58,759
+İçerideki bilgisayarı şifreleyin.
+
+140
+00:06:58,759 --> 00:07:03,267
+Her açılışta, hâlâ bankanın kurduğu bilgisayar olup olmadığını kontrol edin.
+
+141
+00:07:03,627 --> 00:07:06,908
+Ve bir şeyler ters görünürse, makineyi ödeme yapmadan kapatın.
+
+142
+00:07:07,268 --> 00:07:10,812
+Makinelerin bakımını yapanları bir şeyler ters gittiğinde fark etmeleri için eğitin.
+
+143
+00:07:10,812 --> 00:07:12,823
+Ve diğer bankalara ne gördüğünüzü anlatın.
+
+144
+00:07:13,183 --> 00:07:14,836
+Bunların hiçbiri yeni teknoloji değil.
+
+145
+00:07:14,836 --> 00:07:17,396
+Barnaby Jack'in sahnede gösterdiği fikrin aynısı.
+
+146
+00:07:17,396 --> 00:07:19,476
+Sizinle konuşan her şeye güvenmeyin.
+
+147
+00:07:19,836 --> 00:07:22,987
+Bir gün bir ATM'nin ön kapağı açık birini görürseniz,
+
+148
+00:07:22,987 --> 00:07:25,325
+ve etrafta bankanın aracı yoksa, aramaya değer.
+
+149
+00:07:28,425 --> 00:07:30,440
+Yani aralık sonu itibarıyla.
+
+150
+00:07:30,440 --> 00:07:33,530
+2020'den bu yana Amerika Birleşik Devletleri'nde 1,900 saldırı.
+
+151
+00:07:33,890 --> 00:07:36,678
+Tek bir yılda $20 million'dan fazlası.
+
+152
+00:07:36,678 --> 00:07:39,251
+Sadece bir davada 93 kişi suçlandı.
+
+153
+00:07:39,611 --> 00:07:42,702
+Hiçbir müşteri hesabı boşaltılmadı. Sadece makineler.
+
+154
+00:07:43,062 --> 00:07:45,332
+Ya Glendale'deki, videodaki adamlar?
+
+155
+00:07:45,332 --> 00:07:48,738
+Bulduğumuz haberlerde, bunun için henüz kimse suçlanmadı.
+
+156
+00:07:49,098 --> 00:07:51,733
+Bir yerlerde, banknot yelpazesiyle çekilmiş bir selfie var.
+
+157
+00:07:51,733 --> 00:07:54,469
+Her saniyeyi kaydeden bir kameranın önünde çekilmiş.
+
+158
+00:07:54,829 --> 00:07:55,962
+Burası Siphon Files.
+
+159
+00:07:55,962 --> 00:07:58,982
+Bu videodaki her iddianın kaynağı açıklamada.

@@ -1,0 +1,159 @@
+Bu yılın mart ayı. Glendale, Wisconsin'de bir banka.
+İki adam bankanın ATM'sinin önünde duruyor.
+İkisi de kart takmıyor.
+İkisi de şifre girmiyor.
+Biri makinenin ön kapağını bir anahtarla açıyor.
+Ekran kararıyor.
+Sonra hiçbir şey olmamış gibi yeniden açılıyor.
+Uzaklaşıyorlar.
+Yaklaşık bir saat sonra geri dönüyorlar.
+Ve makine onlara para vermeye başlıyor.
+Deste deste.
+Biri banknotları yelpaze gibi açıp selfie çekiyor.
+İki adam, bir anahtar ve yaklaşık bir saat.
+Yaklaşık $110,000. Hiçbir hesaba dokunulmadı.
+Hiçbir kart çalınmadı.
+FBI'ın bunun için bir adı var.
+Bunu bir bankayı soymanın yeni yolu olarak tanımlıyor.
+Ve geçen yıl bu 700'den fazla kez yaşandı.
+Nasıl işlediğini anlamak için,
+bir ATM'nin dışarıdan nasıl göründüğünü unutmak gerekiyor.
+İçeride aslında üç şey var.
+Banknotlarla dolu bir kasa.
+Onları sayan bir mekanizma.
+Ve sıradan bir bilgisayar.
+Birçoğu Windows ile çalışıyor.
+Belki masanızda duran sistemin aynısı.
+Kartınızı taktığınızda,
+o bilgisayar bankanıza tek bir soru sorar: bu kişi parayı alabilir mi?
+Banka evet derse, bilgisayar mekanizmaya kaç banknot sayacağını söyler.
+Mühendisler bu komut katmanına XFS diyor.
+Ortak bir standart,
+bu yüzden farklı üreticilerin makineleri aynı komutları anlıyor.
+Kasa bir levyeye dayanacak şekilde yapılmış.
+Zayıf nokta, bilgisayar ile para arasındaki konuşma.
+Çünkü mekanizma kimin istediğini kontrol etmiyor.
+Sadece sayıyor.
+Yani emirleri başka biri verirse, bankaya hiç sorulmuyor.
+Kart yok. Hesap yok.
+Kimsenin itiraz edebileceği bir işlem yok.
+Sadece kendisine söyleneni yapan bir makine.
+Fikir yeni değil. 2010 yazında,
+Barnaby Jack adında bir güvenlik araştırmacısı Las Vegas'ta bir sahneye çıktı.
+Black Hat'ti, dünyanın en büyük hacker konferanslarından biri.
+Yanında iki sıradan ATM.
+Aynı sunumu bir yıl önce de yapmaya çalışmıştı.
+Bir ATM üreticisinin itirazı üzerine son anda iptal edilmişti.
+Kasaya dokunmadı. Hiçbir kilidi kırmadı.
+Makinelerden birine bambaşka bir yerden, bir ağ üzerinden ulaştı.
+Ekranda tek bir kelime belirdi. Jackpot.
+Küçük bir melodi çalmaya başladı.
+Ve makineler tüm salonun önünde para kusmaya başladı.
+Hırsızlık yapmıyordu. Sektörü uyarıyordu.
+Makinelerini kullandığı iki üretici, gösterdiği açıkları zaten kapatmıştı.
+Mesajı basitti: bu makineler kendileriyle konuşan her şeye güveniyor.
+Barnaby Jack 2013'te öldü.
+O zamana kadar uyarı konferans salonundan çoktan çıkmıştı.
+Aynı yıl, 2013'te,
+güvenlik araştırmacıları Mexico'daki ATM'lerde yeni bir şey buldu.
+Bir zararlı yazılım.
+Adını zenginliğin Yunan tanrısından alarak Ploutus koydular.
+Bir makineye yerleştiğinde, para mekanizması bankaya değil ona itaat ediyordu.
+Sonraki bir sürüm, bir telefondan gönderilen SMS ile ödeme yapmaya zorlanabiliyordu.
+Bundan sonra neredeyse beş yıl boyunca,
+Amerika Birleşik Devletleri'nde tek bir doğrulanmış vaka olmadı.
+Sonra, Ocak 2018'de,
+Secret Service Amerikan bankalarına sessiz bir uyarı gönderdi.
+Saldırılar sınırı geçmişti.
+İlk kez Amerika Birleşik Devletleri'nde ATM'ler bu şekilde boşaltılmıştı.
+Uyarıya göre ekipler ATM teknisyeni kılığına giriyordu.
+Kimse bir ATM tamir eden adama ikinci kez bakmaz.
+Yoldan geçenler için ekran sadece makinenin hizmet dışı olduğunu gösteriyordu.
+Ve daha önceki saldırılarda, dedi uyarı,
+banknotlar her 23 saniyede 40 adet hızla çıkıyordu.
+Para büyük bir çantaya giriyordu.
+Sonra teknisyenler ekipmanlarını almak için geri dönüyordu.
+O ilk Amerikan vakalarında,
+Secret Service'e göre, $1 million'dan fazlası alındı.
+Yöntemin, sahnedeki gösterinin ihtiyaç duymadığı bir şeye ihtiyacı vardı.
+Birinin makinenin başında durması gerekiyordu.
+Glendale'deki kamera tam olarak bunu gösteriyor.
+Dünyanın öbür ucunda karanlık bir odada bir hacker değil.
+Bir otoparkta, ellerinde bir anahtarla iki adam.
+Bu yılın şubat ayında FBI ülke genelindeki bankalara bir uyarı gönderdi.
+2020'den bu yana Amerika Birleşik Devletleri'nde 1,900 jackpotting saldırısı bildirilmişti.
+Bunların 700'den fazlası yalnızca 2025'te yaşandı.
+O tek yıl bankalara $20 million'dan fazlasına mal oldu.
+2021'den beri açtığı davalarda,
+Adalet Bakanlığı kayıpları yaklaşık $40 million olarak hesaplıyor.
+FBI'ın ifadesiyle, para dakikalar içinde çıkabiliyor.
+Ve çoğu zaman kimse fark etmiyor, ta ki para gidene kadar.
+Glendale'den bir hafta sonra, Milwaukee yakınlarındaki başka bir kasaba olan Greenfield'da,
+başka bir bankanın makinesinden yaklaşık $230,000 çıktı.
+İkisinin bağlantılı olup olmadığını kimse söylemedi.
+Texas'ta tek bir ilçede, $236,000'dan fazlası aynı şekilde gitti.
+2025 yılbaşı gecesi, savcılara göre,
+Norwich, Connecticut'taki bir makine de hedef alındı.
+Ve işte insanların yanlış anladığı kısım.
+O makinelerden birini kullandıysanız, paranız hiçbir zaman tehlikede değildi.
+Jackpotting hesaplardan para almaz.
+Makineden alır.
+Bedeli banka ya da makinenin sahibi olan küçük işletme öder.
+Ve çoğu insanın bunu hiç duymamasının nedeni de bu.
+Peki bunu kim yapıyor?
+Nebraska'daki bir mahkemede,
+federal savcılar türünün en büyük davasını kuruyor.
+Şubat itibarıyla 93 kişi suçlanmıştı.
+Aralık 2025'te 54 kişiyle başladı.
+Sonra ocakta 31 kişi daha. Sonra altı kişi daha.
+Adalet Bakanlığı davayı, ABD hükümetinin terör örgütü olarak tanımladığı bir Venezuela çetesiyle ilişkilendiriyor.
+İddianamelere göre,
+ekipler birkaç araçla, gruplar halinde hareket ediyordu.
+Önce bir bankaya ya da kredi birliğine bakıyorlardı.
+Makinenin nerede durduğuna.
+Ne tür bir alarmı olduğuna.
+Sonra, savcıların iddiasına göre, makineyi açıp zararlı yazılımı yüklüyorlardı.
+O davadaki bankaların kayıpları şimdiye kadar: $6 million'dan fazla.
+Ve almaya çalışıp alamadıkları en az $1.7 million daha.
+Adalet Bakanlığı'na göre her girişim,
+bankaya $100,000'dan fazlasına mal oldu.
+Suçlamalar arasında banka dolandırıcılığı, banka hırsızlığı ve bilgisayarlara zarar verme var.
+Azami cezalar 20 yıldan 335'e kadar uzanıyor.
+Mesele sadece Nebraska değil.
+Bu yılın başında iki adam Augusta,
+Maine'de, savcıların jackpotting girişimi dediği olayın ardından tutuklandı.
+Bunların hiçbiri henüz mahkemede kanıtlanmadı.
+Bunlar suçlamalar.
+Her biri masum kabul ediliyor.
+Peki 2010'daki bir konferansın numarası neden hâlâ işe yarıyor?
+Çünkü zayıflık tek bir makinedeki bir hata değil.
+Bu makinelerin nasıl yapıldığında yatıyor.
+Daha 2018'de Secret Service'in tavsiyesi açıktı.
+Hâlâ Windows XP çalıştıran makineler en kolay hedeflerdi.
+Güncelleyin.
+FBI'ın bankalara tavsiyesi neredeyse açık bırakılanların listesi gibi okunuyor.
+İnternetten öylece satın alınamayan kilitler.
+Servis kapısı açıldığında ve kimse beklenmiyorken çalan bir alarm.
+Titreşim ve ısı sensörleri.
+Kayıtlarını saklayan kameralar.
+İçerideki bilgisayarı şifreleyin.
+Her açılışta, hâlâ bankanın kurduğu bilgisayar olup olmadığını kontrol edin.
+Ve bir şeyler ters görünürse, makineyi ödeme yapmadan kapatın.
+Makinelerin bakımını yapanları bir şeyler ters gittiğinde fark etmeleri için eğitin.
+Ve diğer bankalara ne gördüğünüzü anlatın.
+Bunların hiçbiri yeni teknoloji değil.
+Barnaby Jack'in sahnede gösterdiği fikrin aynısı.
+Sizinle konuşan her şeye güvenmeyin.
+Bir gün bir ATM'nin ön kapağı açık birini görürseniz,
+ve etrafta bankanın aracı yoksa, aramaya değer.
+Yani aralık sonu itibarıyla.
+2020'den bu yana Amerika Birleşik Devletleri'nde 1,900 saldırı.
+Tek bir yılda $20 million'dan fazlası.
+Sadece bir davada 93 kişi suçlandı.
+Hiçbir müşteri hesabı boşaltılmadı. Sadece makineler.
+Ya Glendale'deki, videodaki adamlar?
+Bulduğumuz haberlerde, bunun için henüz kimse suçlanmadı.
+Bir yerlerde, banknot yelpazesiyle çekilmiş bir selfie var.
+Her saniyeyi kaydeden bir kameranın önünde çekilmiş.
+Burası Siphon Files.
+Bu videodaki her iddianın kaynağı açıklamada.

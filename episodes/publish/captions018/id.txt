@@ -1,0 +1,159 @@
+Maret tahun ini. Sebuah bank di Glendale, Wisconsin.
+Dua pria berhenti di depan mesin ATM-nya.
+Tak satu pun memasukkan kartu.
+Tak satu pun mengetik PIN.
+Salah satunya membuka bagian depan mesin dengan kunci.
+Layarnya menjadi hitam.
+Lalu menyala lagi, seolah tak terjadi apa-apa.
+Mereka pergi.
+Sekitar satu jam kemudian, mereka kembali.
+Dan mesin itu mulai memberi mereka uang.
+Gepok demi gepok.
+Salah satunya membentangkan uang seperti kipas dan berswafoto.
+Dua pria, satu kunci, dan sekitar satu jam.
+Sekitar $110,000. Tak ada rekening yang disentuh.
+Tak ada kartu yang dicuri.
+FBI punya nama untuk ini.
+Menyebutnya cara baru merampok bank.
+Dan tahun lalu, ini terjadi lebih dari 700 kali.
+Untuk memahami cara kerjanya,
+Anda harus melupakan rupa mesin ATM dari luar.
+Di dalamnya, sebenarnya ada tiga hal.
+Brankas berisi uang kertas.
+Mekanisme yang menghitungnya.
+Dan sebuah komputer biasa.
+Banyak di antaranya memakai Windows.
+Jenis sistem yang sama yang mungkin ada di meja Anda.
+Saat Anda memasukkan kartu,
+komputer itu mengajukan satu pertanyaan ke bank Anda: bolehkah orang ini mengambil uangnya?
+Jika bank bilang ya, komputer memberi tahu mekanisme berapa lembar yang harus dihitung.
+Para insinyur menyebut lapisan perintah itu XFS.
+Itu standar bersama,
+jadi mesin dari produsen berbeda memahami perintah yang sama.
+Brankas dibuat untuk menahan linggis.
+Titik lemahnya adalah percakapan antara komputer dan uang.
+Karena mekanismenya tidak memeriksa siapa yang meminta.
+Ia hanya menghitung.
+Jadi jika orang lain yang memberi perintah, bank tak pernah ditanya sama sekali.
+Tanpa kartu. Tanpa rekening.
+Tanpa transaksi yang bisa disanggah siapa pun.
+Hanya mesin yang melakukan apa yang diperintahkan.
+Idenya bukan hal baru. Pada musim panas 2010,
+seorang peneliti keamanan bernama Barnaby Jack naik ke panggung di Las Vegas.
+Itu Black Hat, salah satu konferensi peretasan terbesar di dunia.
+Di sampingnya, dua mesin ATM biasa.
+Ia pernah mencoba membawakan presentasi yang sama setahun sebelumnya.
+Presentasi itu dibatalkan di menit terakhir, setelah sebuah produsen ATM keberatan.
+Ia tidak menyentuh brankas. Ia tidak membongkar kunci apa pun.
+Salah satu mesin ia jangkau dari tempat yang sama sekali lain, lewat jaringan.
+Layarnya menyala dengan satu kata. Jackpot.
+Sebuah lagu kecil mulai diputar.
+Dan mesin-mesin itu mulai memuntahkan uang, di depan seluruh ruangan.
+Ia tidak mencuri. Ia sedang memperingatkan industri.
+Dua produsen yang mesinnya ia pakai sudah memperbaiki celah yang ia tunjukkan.
+Pesannya sederhana: mesin-mesin ini memercayai apa pun yang berbicara dengannya.
+Barnaby Jack meninggal pada 2013.
+Saat itu, peringatannya sudah lama keluar dari ruang konferensi.
+Pada tahun yang sama, 2013,
+peneliti keamanan menemukan sesuatu yang baru di mesin ATM di Mexico.
+Sebuah perangkat lunak jahat.
+Mereka menamainya Ploutus, dari dewa kekayaan Yunani.
+Begitu masuk ke mesin, mekanisme uang menuruti perangkat itu, bukan bank.
+Versi berikutnya bisa disuruh mengeluarkan uang lewat SMS, dikirim dari ponsel.
+Selama hampir lima tahun setelahnya,
+tak ada satu pun kasus yang terkonfirmasi di Amerika Serikat.
+Lalu, pada Januari 2018,
+Secret Service mengirim peringatan diam-diam ke bank-bank Amerika.
+Serangan itu sudah melintasi perbatasan.
+Untuk pertama kalinya, mesin ATM di Amerika Serikat dikuras dengan cara ini.
+Menurut peringatan itu, para kru menyamar sebagai teknisi ATM.
+Tak ada yang melirik dua kali pada pria yang memperbaiki ATM.
+Bagi siapa pun yang lewat, layar hanya menunjukkan mesin sedang rusak.
+Dan dalam serangan sebelumnya, kata peringatan itu,
+uang keluar dengan laju 40 lembar setiap 23 detik.
+Uangnya masuk ke sebuah tas besar.
+Lalu para teknisi kembali untuk mengambil peralatan mereka.
+Dalam kasus-kasus pertama di Amerika itu,
+menurut Secret Service, lebih dari $1 million dibawa kabur.
+Metode ini butuh satu hal yang tidak dibutuhkan pertunjukan di panggung.
+Seseorang harus berdiri di depan mesin.
+Persis itulah yang ditunjukkan kamera di Glendale.
+Bukan peretas di kamar gelap di belahan dunia lain.
+Dua pria di tempat parkir, dengan sebuah kunci.
+Pada Februari tahun ini, FBI mengirim peringatan ke bank-bank di seluruh negeri.
+Sejak 2020, 1,900 serangan jackpotting dilaporkan di Amerika Serikat.
+Lebih dari 700 di antaranya terjadi pada 2025 saja.
+Satu tahun itu merugikan bank lebih dari $20 million.
+Dari perkara yang diajukannya sejak 2021,
+Departemen Kehakiman memperkirakan kerugiannya sekitar $40 million.
+Menurut FBI, uang bisa keluar dalam hitungan menit.
+Dan sering kali, tak ada yang sadar sampai uangnya hilang.
+Seminggu setelah Glendale, di Greenfield, kota lain dekat Milwaukee,
+sekitar $230,000 keluar dari mesin bank lain.
+Tak ada yang menyatakan apakah keduanya berkaitan.
+Di Texas, di satu county saja, lebih dari $236,000 hilang dengan cara yang sama.
+Pada malam Tahun Baru 2025, menurut jaksa,
+sebuah mesin di Norwich, Connecticut, juga dibobol.
+Dan inilah bagian yang sering disalahpahami.
+Jika Anda memakai salah satu mesin itu, uang Anda tidak pernah dalam bahaya.
+Jackpotting tidak mengambil uang dari rekening.
+Ia mengambilnya dari mesin.
+Yang menanggung adalah bank, atau usaha kecil pemilik mesin.
+Dan itu juga sebabnya kebanyakan orang tak pernah mendengarnya.
+Jadi, siapa pelakunya?
+Di sebuah pengadilan di Nebraska,
+jaksa federal sedang menyusun perkara terbesar dari jenis ini.
+Hingga Februari, 93 orang telah didakwa.
+Dimulai dengan 54 orang pada Desember 2025.
+Lalu 31 orang lagi pada Januari. Lalu enam lagi.
+Departemen Kehakiman mengaitkan perkara ini dengan geng Venezuela yang ditetapkan pemerintah AS sebagai organisasi teroris.
+Menurut surat dakwaan,
+para kru bepergian dalam kelompok, dengan beberapa kendaraan.
+Mereka lebih dulu mengamati sebuah bank atau koperasi kredit.
+Di mana mesinnya berada.
+Alarm seperti apa yang dimilikinya.
+Lalu, menurut jaksa, mereka membuka mesin dan memasang perangkat lunak jahat itu.
+Kerugian bank dalam perkara itu sejauh ini: lebih dari $6 million.
+Dan setidaknya $1.7 million lagi yang coba mereka ambil tapi gagal.
+Setiap percobaan, menurut Departemen Kehakiman,
+merugikan bank lebih dari $100,000.
+Dakwaannya termasuk penipuan bank, pembobolan bank, dan perusakan komputer.
+Hukuman maksimalnya berkisar dari 20 tahun hingga 335.
+Bukan hanya Nebraska.
+Awal tahun ini, dua pria ditangkap di Augusta,
+Maine, setelah apa yang disebut jaksa sebagai percobaan jackpotting.
+Belum ada satu pun dari ini yang terbukti di pengadilan.
+Ini masih dakwaan.
+Setiap orang dari mereka dianggap tidak bersalah.
+Jadi mengapa trik dari konferensi 2010 masih berhasil?
+Karena kelemahannya bukan cacat pada satu mesin.
+Kelemahannya ada pada cara mesin-mesin ini dibuat.
+Sejak 2018, saran Secret Service sudah tegas.
+Mesin yang masih memakai Windows XP adalah sasaran paling mudah.
+Perbarui.
+Saran FBI kepada bank hampir seperti daftar hal yang dibiarkan terbuka.
+Kunci yang tidak bisa begitu saja dibeli secara daring.
+Alarm saat pintu servis terbuka padahal tak ada jadwal.
+Sensor getaran dan panas.
+Kamera yang menyimpan rekamannya.
+Enkripsi komputer di dalamnya.
+Periksa, setiap kali menyala, bahwa itu masih komputer yang dipasang bank.
+Dan jika ada yang janggal, matikan mesin sebelum mengeluarkan uang.
+Latih petugas perawatan mesin agar sadar saat ada yang tidak beres.
+Dan beri tahu bank lain apa yang Anda lihat.
+Tak satu pun dari itu teknologi baru.
+Itu ide yang sama yang ditunjukkan Barnaby Jack di panggung.
+Jangan percaya apa pun yang berbicara dengan Anda.
+Jika suatu saat Anda melihat seseorang dengan bagian depan ATM terbuka,
+dan tak ada mobil bank di dekatnya, itu layak dilaporkan.
+Jadi, per akhir Desember.
+1,900 serangan di Amerika Serikat sejak 2020.
+Lebih dari $20 million dalam satu tahun.
+93 orang didakwa dalam satu perkara saja.
+Tak ada rekening nasabah yang dikuras. Hanya mesinnya.
+Dan di Glendale, pria-pria dalam video itu?
+Dalam laporan yang kami temukan, belum ada yang didakwa atas kejadian itu.
+Di suatu tempat, ada swafoto dengan kipas uang kertas.
+Diambil di depan kamera yang merekam setiap detik.
+Ini Siphon Files.
+Setiap klaim dalam video ini punya sumber di deskripsi.

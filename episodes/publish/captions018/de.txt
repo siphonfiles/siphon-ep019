@@ -1,0 +1,159 @@
+März dieses Jahres. Eine Bank in Glendale, Wisconsin.
+Zwei Männer halten an ihrem Geldautomaten.
+Keiner von beiden steckt eine Karte ein.
+Keiner von beiden tippt eine PIN.
+Einer öffnet die Front des Automaten mit einem Schlüssel.
+Der Bildschirm wird schwarz.
+Dann startet er neu, als wäre nichts gewesen.
+Sie fahren weg.
+Etwa eine Stunde später kommen sie zurück.
+Und der Automat fängt an, ihnen Geld zu geben.
+Bündel um Bündel.
+Einer fächert die Scheine auf und macht ein Selfie.
+Zwei Männer, ein Schlüssel und etwa eine Stunde.
+Rund $110,000. Kein Konto wurde angerührt.
+Keine Karte wurde gestohlen.
+Das FBI hat dafür einen Namen.
+Es nennt es eine neue Art, eine Bank auszurauben.
+Und letztes Jahr ist es mehr als 700 Mal passiert.
+Um zu verstehen, wie das funktioniert,
+muss man vergessen, wie ein Geldautomat von außen aussieht.
+Innen sind es eigentlich drei Dinge.
+Ein Tresor voller Scheine.
+Ein Mechanismus, der sie abzählt.
+Und ein ganz gewöhnlicher Computer.
+Viele davon laufen mit Windows.
+Dasselbe System, das vielleicht auf deinem Schreibtisch steht.
+Wenn du deine Karte einsteckst,
+stellt dieser Computer deiner Bank eine einzige Frage: Darf diese Person das Geld haben?
+Sagt die Bank ja, sagt der Computer dem Mechanismus, wie viele Scheine er zählen soll.
+Ingenieure nennen diese Befehlsebene XFS.
+Es ist ein gemeinsamer Standard,
+also verstehen Automaten verschiedener Hersteller dieselben Befehle.
+Der Tresor ist gebaut, um einem Brecheisen standzuhalten.
+Die Schwachstelle ist das Gespräch zwischen dem Computer und dem Geld.
+Denn der Mechanismus prüft nicht, wer fragt.
+Er zählt einfach.
+Wenn also jemand anderes die Befehle gibt, wird die Bank gar nicht gefragt.
+Keine Karte. Kein Konto.
+Keine Transaktion, die jemand anfechten könnte.
+Nur ein Automat, der tut, was man ihm sagt.
+Die Idee ist nicht neu. Im Sommer 2010
+betrat ein Sicherheitsforscher namens Barnaby Jack eine Bühne in Las Vegas.
+Es war die Black Hat, eine der größten Hackerkonferenzen der Welt.
+Neben ihm zwei gewöhnliche Geldautomaten.
+Denselben Vortrag hatte er schon ein Jahr zuvor halten wollen.
+Er wurde in letzter Minute gestrichen, nachdem ein Automatenhersteller Einspruch erhob.
+Er rührte den Tresor nicht an. Er knackte kein Schloss.
+Einen der Automaten erreichte er von ganz woanders, über ein Netzwerk.
+Auf dem Bildschirm erschien ein einziges Wort. Jackpot.
+Eine kleine Melodie begann zu spielen.
+Und die Automaten fingen an, Geld auszuspucken, vor dem ganzen Saal.
+Er stahl nicht. Er warnte die Branche.
+Die beiden Hersteller, deren Automaten er nutzte, hatten die gezeigten Lücken schon behoben.
+Seine Botschaft war einfach: Diese Automaten vertrauen allem, was mit ihnen spricht.
+Barnaby Jack starb 2013.
+Da hatte die Warnung den Konferenzsaal längst verlassen.
+Im selben Jahr, 2013,
+fanden Sicherheitsforscher etwas Neues auf Geldautomaten in Mexico.
+Eine Schadsoftware.
+Sie nannten sie Ploutus, nach dem griechischen Gott des Reichtums.
+War sie einmal auf einem Automaten, gehorchte der Geldmechanismus ihr statt der Bank.
+Eine spätere Version ließ sich per SMS von einem Handy zum Auszahlen bringen.
+Fast fünf Jahre danach
+gab es keinen einzigen bestätigten Fall in den Vereinigten Staaten.
+Dann, im Januar 2018,
+schickte der Secret Service eine stille Warnung an amerikanische Banken.
+Die Angriffe hatten die Grenze überquert.
+Zum ersten Mal waren Geldautomaten in den Vereinigten Staaten auf diese Weise geleert worden.
+Laut der Warnung verkleideten sich die Trupps als Automatentechniker.
+Niemand schaut zweimal hin, wenn ein Mann einen Geldautomaten repariert.
+Für Passanten zeigte der Bildschirm nur, dass der Automat außer Betrieb war.
+Und bei früheren Angriffen, so die Warnung,
+kamen die Scheine im Takt von 40 alle 23 Sekunden heraus.
+Das Geld kam in eine große Tasche.
+Dann kamen die Techniker zurück, um ihre Ausrüstung abzuholen.
+In diesen ersten amerikanischen Fällen,
+so der Secret Service, wurden mehr als $1 million erbeutet.
+Die Methode brauchte etwas, das die Bühnenshow nicht brauchte.
+Jemand musste am Automaten stehen.
+Genau das zeigt die Kamera in Glendale.
+Kein Hacker in einem dunklen Raum am anderen Ende der Welt.
+Zwei Männer auf einem Parkplatz, mit einem Schlüssel.
+Im Februar dieses Jahres schickte das FBI eine Warnung an Banken im ganzen Land.
+Seit 2020 waren in den Vereinigten Staaten 1,900 Jackpotting-Angriffe gemeldet worden.
+Mehr als 700 davon allein 2025.
+Dieses eine Jahr kostete die Banken mehr als $20 million.
+Über die Fälle, die es seit 2021 angeklagt hat,
+beziffert das Justizministerium die Verluste auf rund $40 million.
+In den Worten des FBI kann das Geld in Minuten herauskommen.
+Und oft merkt es niemand, bis es weg ist.
+Eine Woche nach Glendale, in Greenfield, einem anderen Ort bei Milwaukee,
+kamen etwa $230,000 aus dem Automaten einer anderen Bank.
+Ob die beiden Fälle zusammenhängen, hat niemand gesagt.
+In Texas gingen in einem einzigen County mehr als $236,000 auf dieselbe Weise verloren.
+An Silvester 2025, so die Staatsanwaltschaft,
+traf es auch einen Automaten in Norwich, Connecticut.
+Und hier ist der Teil, den viele falsch verstehen.
+Wer einen dieser Automaten benutzt hat, dessen Geld war nie in Gefahr.
+Jackpotting nimmt kein Geld von Konten.
+Es nimmt es aus dem Automaten.
+Es zahlt die Bank oder das kleine Geschäft, dem der Automat gehört.
+Und genau deshalb haben die meisten Menschen nie davon gehört.
+Wer also steckt dahinter?
+In einem Gericht in Nebraska
+bauen Bundesstaatsanwälte den größten Fall dieser Art auf.
+Bis Februar waren 93 Menschen angeklagt.
+Es begann mit 54 im Dezember 2025.
+Dann 31 weitere im Januar. Dann noch sechs.
+Das Justizministerium bringt den Fall mit einer venezolanischen Bande in Verbindung, die die US-Regierung als Terrororganisation eingestuft hat.
+Laut den Anklageschriften
+reisten die Trupps in Gruppen, mit mehreren Fahrzeugen.
+Zuerst sahen sie sich eine Bank oder eine Kreditgenossenschaft an.
+Wo der Automat stand.
+Welche Art von Alarm er hatte.
+Dann, so die Staatsanwaltschaft, öffneten sie den Automaten und spielten die Schadsoftware auf.
+Die Verluste der Banken in diesem Fall bisher: mehr als $6 million.
+Und mindestens $1.7 million mehr, die sie zu holen versuchten, aber nicht bekamen.
+Jeder Versuch, so das Justizministerium,
+kostete die Bank mehr als $100,000.
+Zu den Anklagepunkten gehören Bankbetrug, Bankeinbruch und Computersabotage.
+Die Höchststrafen reichen von 20 Jahren bis 335.
+Es ist nicht nur Nebraska.
+Anfang dieses Jahres wurden zwei Männer in Augusta,
+Maine, festgenommen, nach einem, wie die Staatsanwaltschaft sagt, versuchten Jackpotting.
+Nichts davon ist bisher vor Gericht bewiesen.
+Es sind Anklagen.
+Für jeden von ihnen gilt die Unschuldsvermutung.
+Warum also funktioniert ein Trick von einer Konferenz aus dem Jahr 2010 immer noch?
+Weil die Schwäche kein Fehler eines einzelnen Automaten ist.
+Sie steckt darin, wie diese Automaten gebaut sind.
+Schon 2018 war der Rat des Secret Service deutlich.
+Automaten, die noch mit Windows XP liefen, waren die leichtesten Ziele.
+Aktualisiert sie.
+Der Rat des FBI an die Banken liest sich fast wie eine Liste dessen, was offen geblieben ist.
+Schlösser, die man nicht einfach online kaufen kann.
+Ein Alarm, wenn die Servicetür aufgeht und niemand angemeldet war.
+Sensoren für Erschütterung und Hitze.
+Kameras, die ihre Aufnahmen behalten.
+Den Computer im Inneren verschlüsseln.
+Bei jedem Start prüfen, ob es noch der Computer ist, den die Bank installiert hat.
+Und wenn etwas nicht stimmt, den Automaten abschalten, bevor er auszahlt.
+Die Leute, die die Automaten warten, schulen, damit sie merken, wenn etwas nicht stimmt.
+Und den anderen Banken erzählen, was man gesehen hat.
+Nichts davon ist neue Technik.
+Es ist dieselbe Idee, die Barnaby Jack auf der Bühne gezeigt hat.
+Vertraue nicht allem, was mit dir spricht.
+Wenn du je jemanden siehst, der die Front eines Geldautomaten offen hat,
+und weit und breit kein Wagen der Bank, lohnt sich ein Anruf.
+Also, Stand Ende Dezember.
+1,900 Angriffe in den Vereinigten Staaten seit 2020.
+Mehr als $20 million in einem einzigen Jahr.
+93 Menschen angeklagt, allein in einem Fall.
+Kein Kundenkonto leergeräumt. Nur die Automaten.
+Und in Glendale, die Männer aus dem Video?
+In den Berichten, die wir gefunden haben, ist dafür noch niemand angeklagt.
+Irgendwo gibt es ein Selfie mit einem Fächer aus Geldscheinen.
+Aufgenommen vor einer Kamera, die jede Sekunde festgehalten hat.
+Das ist Siphon Files.
+Jede Aussage in diesem Video ist in der Beschreibung belegt.

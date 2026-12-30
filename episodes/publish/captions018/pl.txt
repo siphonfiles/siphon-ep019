@@ -1,0 +1,159 @@
+Marzec tego roku. Bank w Glendale w stanie Wisconsin.
+Dwóch mężczyzn podjeżdża pod jego bankomat.
+Żaden z nich nie wkłada karty.
+Żaden z nich nie wpisuje PIN-u.
+Jeden otwiera przód maszyny kluczem.
+Ekran robi się czarny.
+Potem uruchamia się ponownie, jakby nic się nie stało.
+Odjeżdżają.
+Mniej więcej godzinę później wracają.
+A maszyna zaczyna wydawać im pieniądze.
+Plik za plikiem.
+Jeden z nich rozkłada banknoty w wachlarz i robi sobie selfie.
+Dwóch mężczyzn, klucz i mniej więcej godzina.
+Około $110,000. Żadne konto nie zostało naruszone.
+Żadna karta nie została skradziona.
+FBI ma na to nazwę.
+Nazywa to nowym sposobem na obrabowanie banku.
+A w zeszłym roku zdarzyło się to ponad 700 razy.
+Żeby zrozumieć, jak to działa,
+trzeba zapomnieć, jak bankomat wygląda z zewnątrz.
+W środku to tak naprawdę trzy rzeczy.
+Sejf pełen banknotów.
+Mechanizm, który je odlicza.
+I zwykły komputer.
+Wiele z nich działa na Windows.
+Ten sam rodzaj systemu, który może stać na twoim biurku.
+Kiedy wkładasz kartę,
+ten komputer zadaje twojemu bankowi jedno pytanie: czy ta osoba może dostać pieniądze?
+Jeśli bank mówi tak, komputer mówi mechanizmowi, ile banknotów odliczyć.
+Inżynierowie nazywają tę warstwę poleceń XFS.
+To wspólny standard,
+więc maszyny różnych producentów rozumieją te same polecenia.
+Sejf jest zbudowany, żeby wytrzymać łom.
+Słabym punktem jest rozmowa między komputerem a pieniędzmi.
+Bo mechanizm nie sprawdza, kto prosi.
+Po prostu liczy.
+Więc jeśli polecenia wydaje ktoś inny, bank w ogóle nie zostaje zapytany.
+Bez karty. Bez konta.
+Bez transakcji, którą ktoś mógłby zakwestionować.
+Tylko maszyna, która robi, co jej kazano.
+Ten pomysł nie jest nowy. Latem 2010 roku
+badacz bezpieczeństwa Barnaby Jack wszedł na scenę w Las Vegas.
+To była Black Hat, jedna z największych konferencji hakerskich na świecie.
+Obok niego dwa zwykłe bankomaty.
+Ten sam wykład próbował wygłosić rok wcześniej.
+Odwołano go w ostatniej chwili, po sprzeciwie producenta bankomatów.
+Nie dotknął sejfu. Nie wyłamał żadnego zamka.
+Do jednej z maszyn dostał się z zupełnie innego miejsca, przez sieć.
+Na ekranie pojawiło się jedno słowo. Jackpot.
+Zaczęła grać melodyjka.
+A maszyny zaczęły wypluwać pieniądze na oczach całej sali.
+Nie kradł. Ostrzegał branżę.
+Dwaj producenci, których maszyn użył, już naprawili pokazane luki.
+Jego przesłanie było proste: te maszyny ufają wszystkiemu, co z nimi rozmawia.
+Barnaby Jack zmarł w 2013 roku.
+Do tego czasu ostrzeżenie dawno opuściło salę konferencyjną.
+W tym samym roku, 2013,
+badacze bezpieczeństwa znaleźli coś nowego w bankomatach w Mexico.
+Złośliwe oprogramowanie.
+Nazwali je Ploutus, od greckiego boga bogactwa.
+Gdy już trafiło na maszynę, mechanizm pieniędzy słuchał jego, a nie banku.
+Późniejszą wersję można było zmusić do wypłaty SMS-em wysłanym z telefonu.
+Przez prawie pięć lat potem
+nie było ani jednego potwierdzonego przypadku w Stanach Zjednoczonych.
+Potem, w styczniu 2018 roku,
+Secret Service wysłał dyskretne ostrzeżenie do amerykańskich banków.
+Ataki przekroczyły granicę.
+Po raz pierwszy bankomaty w Stanach Zjednoczonych zostały opróżnione w ten sposób.
+Według ostrzeżenia ekipy przebierały się za techników bankomatów.
+Nikt nie patrzy dwa razy na człowieka, który naprawia bankomat.
+Dla przechodniów ekran pokazywał tylko, że maszyna jest nieczynna.
+A przy wcześniejszych atakach, jak głosił alert,
+banknoty wychodziły w tempie 40 co 23 sekundy.
+Gotówka trafiała do dużej torby.
+Potem technicy wracali po swój sprzęt.
+W tych pierwszych amerykańskich przypadkach,
+według Secret Service, zabrano ponad $1 million.
+Metoda wymagała czegoś, czego pokaz na scenie nie wymagał.
+Ktoś musiał stać przy maszynie.
+Dokładnie to pokazuje kamera w Glendale.
+Nie haker w ciemnym pokoju na drugim końcu świata.
+Dwóch mężczyzn na parkingu, z kluczem.
+W lutym tego roku FBI wysłało alert do banków w całym kraju.
+Od 2020 roku w Stanach Zjednoczonych zgłoszono 1,900 ataków typu jackpotting.
+Ponad 700 z nich miało miejsce w samym 2025 roku.
+Ten jeden rok kosztował banki ponad $20 million.
+W sprawach, które wniósł od 2021 roku,
+Departament Sprawiedliwości szacuje straty na około $40 million.
+Słowami FBI: gotówka może wyjść w kilka minut.
+I często nikt tego nie zauważa, dopóki jej nie ma.
+Tydzień po Glendale, w Greenfield, innym miasteczku pod Milwaukee,
+z maszyny innego banku wyszło około $230,000.
+Nikt nie powiedział, czy te dwie sprawy są powiązane.
+W Teksasie, w jednym hrabstwie, w ten sam sposób zniknęło ponad $236,000.
+W sylwestra 2025 roku, jak twierdzą prokuratorzy,
+zaatakowano też maszynę w Norwich w stanie Connecticut.
+A oto część, którą ludzie rozumieją źle.
+Jeśli korzystałeś z jednej z tych maszyn, twoje pieniądze nigdy nie były zagrożone.
+Jackpotting nie zabiera pieniędzy z kont.
+Zabiera je z maszyny.
+Płaci bank albo mała firma, do której należy maszyna.
+I właśnie dlatego większość ludzi nigdy o tym nie słyszała.
+Kto więc za tym stoi?
+W sądzie w Nebrasce
+prokuratorzy federalni budują największą sprawę tego typu.
+Do lutego oskarżono 93 osoby.
+Zaczęło się od 54 w grudniu 2025 roku.
+Potem kolejne 31 w styczniu. Potem jeszcze sześć.
+Departament Sprawiedliwości wiąże sprawę z wenezuelskim gangiem, który rząd USA uznał za organizację terrorystyczną.
+Według aktów oskarżenia
+ekipy podróżowały w grupach, kilkoma pojazdami.
+Najpierw przyglądały się bankowi albo unii kredytowej.
+Gdzie stała maszyna.
+Jaki miała alarm.
+Potem, jak twierdzą prokuratorzy, otwierały maszynę i instalowały na niej złośliwe oprogramowanie.
+Straty banków w tej sprawie do tej pory: ponad $6 million.
+I co najmniej $1.7 million więcej, które próbowali zabrać, ale im się nie udało.
+Każda próba, według Departamentu Sprawiedliwości,
+kosztowała bank ponad $100,000.
+Zarzuty obejmują oszustwo bankowe, włamanie do banku i niszczenie komputerów.
+Maksymalne kary sięgają od 20 lat do 335.
+To nie tylko Nebraska.
+Na początku tego roku dwóch mężczyzn zatrzymano w Augusta,
+w stanie Maine, po tym, co prokuratorzy nazywają próbą jackpottingu.
+Nic z tego nie zostało jeszcze udowodnione w sądzie.
+To są zarzuty.
+Każdego z nich obowiązuje domniemanie niewinności.
+Dlaczego więc sztuczka z konferencji z 2010 roku wciąż działa?
+Bo słabość to nie błąd jednej maszyny.
+Tkwi w tym, jak te maszyny są zbudowane.
+Już w 2018 roku rada Secret Service była dosadna.
+Maszyny wciąż działające na Windows XP były najłatwiejszymi celami.
+Zaktualizujcie je.
+Rada FBI dla banków brzmi niemal jak lista tego, co zostało otwarte.
+Zamki, których nie da się po prostu kupić w internecie.
+Alarm, gdy drzwi serwisowe się otwierają, a nikt nie był umówiony.
+Czujniki wibracji i ciepła.
+Kamery, które zachowują nagrania.
+Szyfrować komputer w środku.
+Sprawdzać przy każdym uruchomieniu, czy to wciąż komputer zainstalowany przez bank.
+A jeśli coś wygląda źle, wyłączyć maszynę, zanim wypłaci.
+Szkolić serwisantów, żeby zauważali, gdy coś jest nie tak.
+I mówić innym bankom, co się widziało.
+Nic z tego nie jest nową technologią.
+To ten sam pomysł, który Barnaby Jack pokazał na scenie.
+Nie ufaj wszystkiemu, co do ciebie mówi.
+Jeśli kiedyś zobaczysz kogoś z otwartym przodem bankomatu,
+a w pobliżu nie ma żadnego busa banku, warto zadzwonić.
+A więc, stan na koniec grudnia.
+1,900 ataków w Stanach Zjednoczonych od 2020 roku.
+Ponad $20 million w jednym roku.
+93 osoby oskarżone w jednej tylko sprawie.
+Żadne konto klienta nie zostało opróżnione. Tylko maszyny.
+A w Glendale, mężczyźni z nagrania?
+W relacjach, które znaleźliśmy, nikogo jeszcze za to nie oskarżono.
+Gdzieś istnieje selfie z wachlarzem banknotów.
+Zrobione przed kamerą, która nagrała każdą sekundę.
+To jest Siphon Files.
+Każde twierdzenie w tym filmie ma źródło w opisie.
