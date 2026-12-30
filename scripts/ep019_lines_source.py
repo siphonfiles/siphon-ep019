@@ -121,7 +121,7 @@ vo("h5", "There's a darker theory. In 2023, a Bulgarian investigative outlet pub
 vo("h6", "But the documents were unsigned. The source was reportedly drunk. And no authority has ever confirmed it.", "S10")
 vo("h7", "As of this video, the FBI still lists her as wanted. Alive, as far as the law is concerned.", "S8")
 vo("h8", "Maybe she's living somewhere under a new name. Maybe she's gone. Nobody can say.", "S8, S10")
-vo("h9", "And wherever she is, the money she took with her is somewhere too.", None)
+vo("h9", "And wherever she is, the missing billions are somewhere too.", None)
 
 # ------------------------------------------------------------------ ending
 card("c7a", 2.4, "STATUS · 30 DECEMBER 2026")

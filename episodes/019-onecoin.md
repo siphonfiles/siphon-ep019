@@ -1,6 +1,6 @@
 # Ep. 019 — Where Did OneCoin's $4 Billion Go?
 
-Script v1, 89 lines, 1350 words. Facts: research/ep019-facts.md.
+Script v1, 89 lines, 1347 words. Facts: research/ep019-facts.md.
 
 - `t1` August 2014. Two people are planning a new cryptocurrency. One of them writes an email about how it should end.  _[S2]_
 - `t2` She calls it the exit strategy. And the first option on her list is this.  _[S2]_
@@ -104,7 +104,7 @@ Script v1, 89 lines, 1350 words. Facts: research/ep019-facts.md.
 - `h6` But the documents were unsigned. The source was reportedly drunk. And no authority has ever confirmed it.  _[S10]_
 - `h7` As of this video, the FBI still lists her as wanted. Alive, as far as the law is concerned.  _[S8]_
 - `h8` Maybe she's living somewhere under a new name. Maybe she's gone. Nobody can say.  _[S8, S10]_
-- `h9` And wherever she is, the money she took with her is somewhere too.
+- `h9` And wherever she is, the missing billions are somewhere too.
 
 **[CARD 2.4s] STATUS · 30 DECEMBER 2026**
 
