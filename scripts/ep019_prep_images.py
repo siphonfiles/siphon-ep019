@@ -8,9 +8,9 @@ R = sys.argv[1]
 OUT = "illustrations/ep019/img"; os.makedirs(OUT, exist_ok=True)
 RUNS = ["run-16", "run-17"]           # later runs replace earlier ones (fixes)
 REJECT = set(json.load(open("illustrations/ep019/rejected.json")))
-BLUR = {"a5_package_box": [(744, 680, 1284, 920)], "b1_living_room_meeting": [(280, 150, 720, 450)],
+BLUR = {"a5_package_box": [(744, 680, 1284, 920), (1040, 0, 1540, 210), (380, 660, 960, 800)], "b1_living_room_meeting": [(280, 150, 720, 450)],
         "d3_bvi_office": [(1124, 540, 1352, 688)], "k6_empty_seat": [(712, 728, 1092, 860)],
-        "h3_reward_envelope": [(1072, 0, 1492, 170)], "t4_sofia_departures": [(312, 120, 2040, 500)],
+        "h3_reward_envelope": [(1072, 0, 1492, 170)], "t4_sofia_departures": [(300, 100, 2048, 620)],
         "k4_boarding_pass": [(632, 680, 1272, 920)], "k1b_india_street": [(1600, 200, 2040, 360), (1480, 800, 1720, 940)],
         "b8_calendar_wait": [(900, 280, 1160, 440)]}
 OUTSIDE = {"a2_sofia_office", "t4b_runway_night", "d3_bvi_office", "d8_yacht_marina", "d8b_cape_cod_house", "d9_two_glasses_balcony", "d13_london_flats", "e2_thai_island_house", "e9_estate_sign", "k1b_india_street", "k2_courthouse_ny", "h4_two_courts", "h5_ionian_yacht", "h8_crowd_street", "h9_open_sea"}
