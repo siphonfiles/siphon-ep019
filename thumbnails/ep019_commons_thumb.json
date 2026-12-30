@@ -1,0 +1,45 @@
+{
+ "photo": "assets/commons/ruja_ignatova_onecoin.jpg",
+ "pre": [
+  300,
+  0,
+  1900,
+  1381
+ ],
+ "pw": 780,
+ "px": 500,
+ "focus": [
+  0.45,
+  0.35
+ ],
+ "side": "left",
+ "dark": [
+  620,
+  360
+ ],
+ "y": 40,
+ "bright": 1.0,
+ "vignette": [
+  0.5,
+  0.45,
+  330,
+  235
+ ],
+ "lines": [
+  [
+   "$4 BILLION.",
+   "R",
+   150
+  ],
+  [
+   "THEN SHE",
+   "W",
+   140
+  ],
+  [
+   "VANISHED.",
+   "W",
+   140
+  ]
+ ]
+}
