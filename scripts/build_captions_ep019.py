@@ -36,7 +36,7 @@ for i, line in enumerate(en):
 if cur:
     groups.append(cur)
 
-NAMES = ["OneCoin", "Ruja Ignatova", "Ruja", "Sofia", "Athens", "Bitcoin", "Greenwood", "Mark Scott", "Scott", "Fenero", "Gilbert Armenta", "Konstantin", "London", "Germany", "Bulgaria", "FBI", "Europol", "Cape Cod", "Siphon Files"]
+NAMES = ["OneCoin", "Ruja Ignatova", "Bitcoin", "Greenwood", "Mark Scott", "Fenero", "Gilbert Armenta", "Konstantin", "FBI", "Europol", "Cape Cod", "Siphon Files"]
 TIME_MAP = {}
 NON_LATIN = {"ru", "ja", "ko", "hi"}
 
