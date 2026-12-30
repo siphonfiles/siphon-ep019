@@ -85,7 +85,7 @@ vo("d6", "The funds made the money look like a respectable investment. Then it m
 vo("d7", "Scott was paid more than fifty million dollars for it.", "S4")
 vo("d8", "He bought a yacht. Luxury cars. Houses by the sea.", "S4")
 vo("d8b", "A fifty-seven-foot yacht. Homes on Cape Cod. All paid for, prosecutors said, with Ruja's money.", "S4")
-vo("d9", "A second trail. A businessman named Gilbert Armenta, once Ruja's boyfriend.", "S5")
+vo("d9", "A second trail. A businessman named Gilbert Armenta. Her former boyfriend.", "S5")
 vo("d10", "He admitted laundering about three hundred million dollars of OneCoin money.", "S5")
 vo("d11", "A third. The company's own head of legal and compliance, the person meant to keep it honest.", "S6")
 vo("d12", "Prosecutors say she arranged the transfer of a hundred and ten million dollars.", "S6")

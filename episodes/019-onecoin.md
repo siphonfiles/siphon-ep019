@@ -68,7 +68,7 @@ Script v1, 89 lines, 1350 words. Facts: research/ep019-facts.md.
 - `d7` Scott was paid more than fifty million dollars for it.  _[S4]_
 - `d8` He bought a yacht. Luxury cars. Houses by the sea.  _[S4]_
 - `d8b` A fifty-seven-foot yacht. Homes on Cape Cod. All paid for, prosecutors said, with Ruja's money.  _[S4]_
-- `d9` A second trail. A businessman named Gilbert Armenta, once Ruja's boyfriend.  _[S5]_
+- `d9` A second trail. A businessman named Gilbert Armenta. Her former boyfriend.  _[S5]_
 - `d10` He admitted laundering about three hundred million dollars of OneCoin money.  _[S5]_
 - `d11` A third. The company's own head of legal and compliance, the person meant to keep it honest.  _[S6]_
 - `d12` Prosecutors say she arranged the transfer of a hundred and ten million dollars.  _[S6]_
@@ -96,7 +96,7 @@ Script v1, 89 lines, 1350 words. Facts: research/ep019-facts.md.
 
 - `h1` Which leaves the one person who knows where the rest is.
 - `h2` In 2022, the FBI put Ruja Ignatova on its Ten Most Wanted list. Only the eleventh woman in the list's history.  _[S8]_
-- `h2b` Europol had already added her to Europe's most wanted list that spring.  _[S8]_
+- `h2b` Europol had already added her to Europe's most wanted list that spring.  _[S18]_
 - `h3` Two years later, the American government raised the reward to five million dollars.  _[S8]_
 - `h3b` The FBI says she may be travelling on a German passport. To the Emirates, to Russia, to Germany, to Greece, or somewhere in Eastern Europe.  _[S8]_
 - `h4` Germany has filed its own charges. So has Bulgaria. Both cases are waiting for a defendant who isn't there.  _[S11, S13]_
