@@ -61,7 +61,7 @@ jobs:
     if: inputs.stills == ''
     runs-on: ubuntu-22.04
     steps:
-      - run: gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes "Montaj ep. 015 (OneCoin) (scale ${{ inputs.scale }}, run ${{ github.run_number }})" --prerelease
+      - run: gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TAG" --notes "Montaj ep. 019 (OneCoin) (scale ${{ inputs.scale }}, run ${{ github.run_number }})" --prerelease
         env:
           GH_TOKEN: ${{ github.token }}
 
