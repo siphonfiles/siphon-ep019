@@ -1,16 +1,16 @@
 {
- "photo": "assets/commons/ruja_ignatova_onecoin.jpg",
+ "photo": "assets/commons/ruja_ignatova_onecoin_padded.jpg",
  "pre": [
-  300,
+  250,
   0,
-  1900,
-  1381
+  1950,
+  1741
  ],
  "pw": 780,
  "px": 500,
  "focus": [
   0.45,
-  0.35
+  0.4
  ],
  "side": "left",
  "dark": [
